@@ -2,25 +2,26 @@
 
 <p align="center"><a href="README.md">English</a> · <strong>简体中文</strong></p>
 
-<p align="center"><img src="assets/banner.svg" alt="Roy Tong — OVO, Prove Anything" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Roy Tong — OVO Lab, Prove Anything" width="100%"></p>
 
-**OVO · Prove Anything。Agent 做事，OVO 让结果经得起追问。**
+**OVO Lab · Prove Anything。Agent 做事，OVO Lab 让结果经得起追问。**
 
-OVO 构建三个开源产品：用真实证据支持产品研究，在明确授权内执行增长工作，独立核验 AI 支出与价值。
+OVO Lab 构建四个开源产品：用真实证据支持产品研究，在明确授权内执行增长工作，交付证据支撑的内容与文档，独立核验 AI 支出与价值。
 
-**关注进展：** [X @elliwoodtong](https://x.com/elliwoodtong) · [加入 OVO Discord](https://discord.gg/UqrM8MCXb)
+**关注进展：** [X @elliwoodtong](https://x.com/elliwoodtong) · [加入 OVO Lab Discord](https://discord.gg/UqrM8MCXb)
 
 [![Askovo on PyPI](https://img.shields.io/pypi/v/askovo?label=askovo)](https://pypi.org/project/askovo/)
 [![Growovo on PyPI](https://img.shields.io/pypi/v/growovo?label=growovo)](https://pypi.org/project/growovo/)
 [![Verovo on PyPI](https://img.shields.io/pypi/v/verovo?label=verovo)](https://pypi.org/project/verovo/)
 
-## 三个产品，同一个判断
+## 四个产品，同一个判断
 
 | 产品 | 核心价值 | 能帮你完成什么 |
 |---|---|---|
 | **[Askovo](https://github.com/roy-tong/askovo)** | **好产品，先从真实证据开始。** | 汇集用户与市场证据、检验需求假设，再决定做什么、不做什么。[官网](https://roy-tong.github.io/Askovo/) · [决策重放](https://roy-tong.github.io/Askovo/examples/decision-replay.html) |
 | **[Growovo](https://github.com/roy-tong/Growovo)** | **你定目标和边界，Growovo 持续完成增长运营。** | 执行授权动作、跟进回复，把回执和业务结果留在同一持久运行时。[官网](https://roy-tong.github.io/Growovo/) · [受控执行](https://roy-tong.github.io/Growovo/examples/controlled-run.html) |
 | **[Verovo](https://github.com/roy-tong/verovo)** | **知道 Agent 花了多少、账单对不对、花得值不值。** | 跟踪支出、独立核验账单，并把成本连接到已验收任务结果。[官网](https://roy-tong.github.io/Verovo/) · [重放账期](https://roy-tong.github.io/Verovo/examples/replayable-period.html) |
+| **[Folovo](https://github.com/roy-tong/Folovo)** | **把任何信号变成有证据的内容。** | 找选题、搭大纲，再按发布平台成稿；early preview。[官网](https://roy-tong.github.io/ovo/folovo/) · [快速开始](https://github.com/roy-tong/Folovo/blob/main/docs/quickstart.md) |
 
 每个产品都能独立使用，也都是开源项目。它们共同探索一个问题：当 Agent 承担越来越多工作，人如何把这些工作转化为可信结果。
 
@@ -59,9 +60,9 @@ Verovo 把费用、交付和任务经济性连接起来，让下一次验收或�
 
 ## 为什么是 Prove Anything
 
-一份完成的回答只是开始。真正有用的下一步，是得到一个人们可以检查、重放并继续使用的交付物。OVO 共享的 **Proof Bundle** 工作，把任务、执行、产物和检查带到不同产品与环境中。
+一份完成的回答只是开始。真正有用的下一步，是得到一个人们可以检查、重放并继续使用的交付物。OVO Lab 共享的 **Proof Bundle** 工作，把任务、执行、产物和检查带到不同产品与环境中。
 
-目标不只是三个工具：让独立复核成为 Agent 工作的常规环节，就像版本控制已经成为软件工作的常规环节。
+目标不只是四个工具：让独立复核成为 Agent 工作的常规环节，就像版本控制已经成为软件工作的常规环节。
 
 当前公开示例均为合成样例。它们验证本地执行与证据处理，不证明客户采用、市场需求或业务增长。
 
