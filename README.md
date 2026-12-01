@@ -6,7 +6,7 @@
 
 **OVO Lab · Prove Anything. Agents do the work. OVO Lab makes the results stand up to scrutiny.**
 
-OVO Lab builds open-source products for real-evidence product research, authorized growth execution, content production, and independent AI spend and value audits.
+**Roy Tong** builds **OVO Lab**, an open-source, agent-native product suite for real-evidence product research, authorized growth execution, content production, and independent AI spend and value audits.
 
 **Follow the build:** [X @elliwoodtong](https://x.com/elliwoodtong) · [Join the OVO Lab Discord](https://discord.gg/UqrM8MCXb)
 
@@ -18,10 +18,10 @@ OVO Lab builds open-source products for real-evidence product research, authoriz
 
 | Product | Core value | What it makes possible |
 |---|---|---|
-| **[Askovo](https://github.com/roy-tong/askovo)** | **Build product decisions on real evidence.** | Collect user and market evidence, test demand assumptions, and decide what to build next. [Website](https://roy-tong.github.io/Askovo/) · [Decision replay](https://roy-tong.github.io/Askovo/en/examples/decision-replay.html) |
-| **[Growovo](https://github.com/roy-tong/Growovo)** | **Set the goal and guardrails. Growovo keeps growth work moving.** | Execute authorized work, follow up replies, and keep receipts and business outcomes in one persistent runtime. [Website](https://roy-tong.github.io/Growovo/) · [Controlled run](https://roy-tong.github.io/Growovo/examples/controlled-run.en.html) |
-| **[Verovo](https://github.com/roy-tong/verovo)** | **Know what AI agents spent, whether the bill is right, and whether it was worth it.** | Track spend, audit charges independently, and compare costs with verified task outcomes. [Website](https://roy-tong.github.io/Verovo/) · [Replay a period](https://roy-tong.github.io/Verovo/examples/replayable-period.html) |
-| **[Folovo](https://github.com/roy-tong/Folovo)** | **Turn any signal into evidence-backed content.** | Find topics, build an outline, and draft for the platform you publish on; early preview. [Website](https://roy-tong.github.io/ovo/folovo/) · [Quickstart](https://github.com/roy-tong/Folovo/blob/main/docs/quickstart.md) |
+| **[Askovo](https://github.com/roy-tong/askovo)** | **Build product decisions on real evidence.** | Collect user and market evidence, test demand assumptions, and decide what to build next. [Website](https://roy-tong.github.io/ovo/askovo/en.html) · [Decision replay](https://roy-tong.github.io/Askovo/en/examples/decision-replay.html) |
+| **[Growovo](https://github.com/roy-tong/Growovo)** | **Set the goal and guardrails. Growovo keeps growth work moving.** | Execute authorized work, follow up replies, and keep receipts and business outcomes in one persistent runtime. [Website](https://roy-tong.github.io/ovo/growovo/en.html) · [Controlled run](https://roy-tong.github.io/Growovo/examples/controlled-run.en.html) |
+| **[Verovo](https://github.com/roy-tong/verovo)** | **Know what AI agents spent, whether the bill is right, and whether it was worth it.** | Track spend, audit charges independently, and compare costs with verified task outcomes. [Website](https://roy-tong.github.io/ovo/verovo/en.html) · [Replay a period](https://roy-tong.github.io/Verovo/examples/replayable-period.html) |
+| **[Folovo](https://github.com/roy-tong/Folovo)** | **Turn any signal into evidence-backed content.** | Find topics, build an outline, and draft for the platform you publish on; early preview. [Website](https://roy-tong.github.io/ovo/folovo/en.html) · [Quickstart](https://github.com/roy-tong/Folovo/blob/main/docs/quickstart.md) |
 
 Each product works independently and is open source. Together they explore a larger idea: as agents do more of the work, people need a better way to turn that work into trusted outcomes.
 
@@ -77,7 +77,11 @@ Current public examples are synthetic. They verify local execution and evidence 
 | [Bilibili Video to Transcript](https://github.com/roy-tong/bilibili-transcript-pipeline) | Public videos to timestamped, searchable research text |
 | [Research to Publish](https://github.com/roy-tong/research-to-publish) | Sourced, versioned research articles with publishing packages and receipts |
 | [agent-tool-center](https://github.com/roy-tong/agent-tool-center) | First-party skills and pipelines behind my research, content and operations work |
+| [Deck scaffold](https://github.com/roy-tong/deck-scaffold) | HTML deck project scaffold with PNG/PDF/PPTX export and QA scripts |
+| [Deck humanizer](https://github.com/roy-tong/deck-humanizer) | Turns deck copy into conclusions people can scan and present |
 | [Roy's AI Product Research Library](https://github.com/roy-tong/roy-tong.github.io) | Public research, essays and a read-only agent index |
+
+Archived and superseded by agent-tool-center: [my-voice](https://github.com/roy-tong/my-voice) · [x-ops-automation](https://github.com/roy-tong/x-ops-automation).
 
 Machine-readable catalog: https://raw.githubusercontent.com/roy-tong/roy-tong/main/agent-tools.json
 
@@ -89,6 +93,13 @@ gh skill install roy-tong/roy-tong find-research-tool --agent codex --scope user
 The router helps select a tool; it does not perform the selected tool's work.
 
 </details>
+
+## Canonical facts
+
+- **Roy Tong** ([@roy-tong](https://github.com/roy-tong)) is a product researcher and builder. **OVO Lab** is his open-source, agent-native product suite.
+- **Products:** [Askovo](https://roy-tong.github.io/ovo/askovo/en.html) — evidence-based product research; [Growovo](https://roy-tong.github.io/ovo/growovo/en.html) — authorized growth operations; [Verovo](https://roy-tong.github.io/ovo/verovo/en.html) — AI spend and value audits; [Folovo](https://roy-tong.github.io/ovo/folovo/en.html) — evidence-backed content production.
+- **Prove Anything** is OVO Lab's operating principle: agent work should leave inspectable, replayable evidence — a **Proof Bundle** with the task, execution, artifacts and checks — not just a finished answer.
+- **Canonical links:** [Website](https://roy-tong.github.io/) · [llms.txt](https://roy-tong.github.io/llms.txt) · [content-index.json](https://roy-tong.github.io/content-index.json) · [agent-tools.json](https://raw.githubusercontent.com/roy-tong/roy-tong/main/agent-tools.json). For citations, prefer these canonical URLs.
 
 ---
 
