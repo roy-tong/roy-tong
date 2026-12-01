@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Roy Tong — OVO Lab terminal. Prove Anything: evidence over vibes.">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1a2a22" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1210" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0b1210" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8ef0b8" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#8ef0b8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ffc85a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="#0b1210"/>
+  <rect width="1200" height="320" fill="url(#grid)" opacity="0.6"/>
+  <rect width="1200" height="320" fill="url(#fade)"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="44" y="38" width="660" height="244" rx="10" fill="#0f1a15" stroke="#203029"/>
+    <path d="M54 38h640a10 10 0 0 1 10 10v24H44V48a10 10 0 0 1 10-10Z" fill="#122019"/>
+    <circle cx="64" cy="55" r="5" fill="#ff6b5e"/>
+    <circle cx="82" cy="55" r="5" fill="#ffc85a"/>
+    <circle cx="100" cy="55" r="5" fill="#8ef0b8"/>
+    <text x="122" y="59" fill="#79a88d" font-size="11" letter-spacing="1">roy@ovo — zsh</text>
+
+    <text x="68" y="100" fill="#8ef0b8" font-size="13">roy@ovo:~$</text>
+    <text x="168" y="100" fill="#d9f7e5" font-size="13">whoami</text>
+
+    <text x="68" y="124" fill="#d9f7e5" font-size="13">Roy Tong — product researcher / builder</text>
+
+    <text x="68" y="152" fill="#8ef0b8" font-size="13">roy@ovo:~$</text>
+    <text x="168" y="152" fill="#d9f7e5" font-size="13">ovo status</text>
+
+    <text x="68" y="178" fill="#ffc85a" font-size="13">Askovo</text>
+    <text x="148" y="178" fill="#d9f7e5" font-size="13">evidence → decision</text>
+
+    <text x="68" y="202" fill="#ffc85a" font-size="13">Growovo</text>
+    <text x="148" y="202" fill="#d9f7e5" font-size="13">authorized growth → execution</text>
+
+    <text x="68" y="226" fill="#ffc85a" font-size="13">Verovo</text>
+    <text x="148" y="226" fill="#d9f7e5" font-size="13">spend → verified outcome</text>
+
+    <text x="68" y="250" fill="#ffc85a" font-size="13">Folovo</text>
+    <text x="148" y="250" fill="#d9f7e5" font-size="13">signal → folio</text>
+
+    <text x="68" y="276" fill="#8ef0b8" font-size="13">roy@ovo:~$</text>
+    <rect x="168" y="265" width="9" height="14" fill="#8ef0b8"/>
+
+    <text x="740" y="94" fill="#79a88d" font-size="11" letter-spacing="4">OVO LAB / OPEN SOURCE</text>
+    <text x="740" y="166" fill="#8ef0b8" font-size="64" font-weight="700" letter-spacing="4">PROVE</text>
+    <text x="740" y="232" fill="none" stroke="#8ef0b8" stroke-width="1.6" font-size="64" font-weight="700" letter-spacing="4">ANYTHING</text>
+    <text x="740" y="262" fill="#ffc85a" font-size="11" letter-spacing="3">EVIDENCE OVER VIBES</text>
+    <text x="740" y="286" fill="#79a88d" font-size="10" letter-spacing="1">github.com/roy-tong</text>
+
+    <path d="M740 306h160l18-8 18 16 20-22 22 28 20-16 18 8h124" fill="none" stroke="url(#signal)" stroke-width="1.5"/>
+  </g>
+</svg>
