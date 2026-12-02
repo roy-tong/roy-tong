@@ -1,513 +1,513 @@
 {
-  "$schema": "https://raw.githubusercontent.com/roy-tong/roy-tong/main/schemas/agent-tools.schema.json",
-  "schema_version": "1.0",
-  "updated_at": "2026-11-24",
-  "catalog_url": "https://raw.githubusercontent.com/roy-tong/roy-tong/main/agent-tools.json",
-  "purpose": "Route a user task to the smallest suitable Roy Tong tool (research, verification, or growth) without confusing discovery, installation, invocation, and successful output.",
-  "router": {
-    "skill": "find-research-tool",
-    "preview_command": "gh skill preview roy-tong/roy-tong find-research-tool",
-    "install_command": "gh skill install roy-tong/roy-tong find-research-tool --agent codex --scope user",
-    "invoke_example": "Use find-research-tool to choose the right research tool for this task and give me the safest first successful action."
-  },
-  "tools": [
+ "$schema": "https://raw.githubusercontent.com/roy-tong/roy-tong/main/schemas/agent-tools.schema.json",
+ "schema_version": "1.0",
+ "updated_at": "2026-12-03",
+ "catalog_url": "https://raw.githubusercontent.com/roy-tong/roy-tong/main/agent-tools.json",
+ "purpose": "Route a user task to the smallest suitable Roy Tong professional service (AI economics, sales development, empirical research, or professional content) without confusing discovery, installation, invocation, and successful output.",
+ "router": {
+  "skill": "find-research-tool",
+  "preview_command": "gh skill preview roy-tong/roy-tong find-research-tool",
+  "install_command": "gh skill install roy-tong/roy-tong find-research-tool --agent codex --scope user",
+  "invoke_example": "Use find-research-tool to choose the right research tool for this task and give me the safest first successful action."
+ },
+ "tools": [
+  {
+   "id": "verovo",
+   "name": "Verovo",
+   "brand": "Verovo",
+   "summary": "AI economics and financial verification. Audit AI spend back to actual tasks, starting with one supplier and one billing period. Verovo prepares line-level buyer actions for payment review, evidence, remediation, renewal and procurement while keeping financial, control, delivery and value conclusions separate.",
+   "match": [
+    "AI delivery acceptance",
+    "AI service renewal review",
+    "交付验收",
+    "续约核验",
+    "AI bill verification",
+    "SaaS or AI support invoice re-count",
+    "agent tool spend audit",
+    "buyer ledger",
+    "AI 服务费用核验",
+    "账单复算",
+    "对账依据",
+    "agent observability semantics",
+    "telemetry conformance",
+    "retry accounting",
+    "operation vs attempt",
+    "LLM token accounting",
+    "遥测语义核查",
+    "用量口径",
+    "task economics",
+    "cost per successful task",
+    "单任务成本",
+    "业务 ROI"
+   ],
+   "avoid": [
+    "automatic refund claims",
+    "contract dispute representation",
+    "load testing",
+    "general APM dashboards"
+   ],
+   "repository": "https://github.com/roy-tong/verovo",
+   "status": "public-beta",
+   "surfaces": [
     {
-      "id": "verovo",
-      "name": "Verovo",
-      "brand": "Verovo",
-      "summary": "Track what AI agents spend, audit whether supplier charges are correct, and compare task costs with verified outcomes. Verovo prepares line-level buyer actions for payment review, evidence, remediation, renewal and procurement while keeping financial, control, delivery and value conclusions separate.",
-      "match": [
-        "AI delivery acceptance",
-        "AI service renewal review",
-        "交付验收",
-        "续约核验",
-        "AI bill verification",
-        "SaaS or AI support invoice re-count",
-        "agent tool spend audit",
-        "buyer ledger",
-        "AI 服务费用核验",
-        "账单复算",
-        "对账依据",
-        "agent observability semantics",
-        "telemetry conformance",
-        "retry accounting",
-        "operation vs attempt",
-        "LLM token accounting",
-        "遥测语义核查",
-        "用量口径",
-        "task economics",
-        "cost per successful task",
-        "单任务成本",
-        "业务 ROI"
-      ],
-      "avoid": [
-        "automatic refund claims",
-        "contract dispute representation",
-        "load testing",
-        "general APM dashboards"
-      ],
-      "repository": "https://github.com/roy-tong/verovo",
-      "status": "public-beta",
-      "surfaces": [
-        {
-          "type": "agent-skill",
-          "name": "verovo"
-        },
-        {
-          "type": "local-cli",
-          "name": "verovo",
-          "commands": [
-            "review",
-            "recount",
-            "economics"
-          ]
-        }
-      ],
-      "input": [
-        "a scoped buyer task with explicit charge and/or delivery criteria and relative local JSON evidence paths",
-        "a supported billing export (CSV) or the bundled synthetic sample",
-        "the vendor whose public billing rules apply",
-        "or telemetry fixtures (JSONL) and the metric claims to check"
-      ],
-      "output": [
-        "separate charge/delivery verdicts, criteria, evidence hashes and offline HTML/JSON reports",
-        "bill re-count with findings in both directions and rule provenance",
-        "amounts labeled as rule-priced findings, not recovered money",
-        "per-invariant PASS / FAIL / AMBIGUOUS / UNPROVABLE for measurement checks",
-        "coverage disclosure for what the data cannot decide"
-      ],
-      "invoke_example": "Use verovo to review this buyer task against the supplied charge and delivery criteria. Keep source and rule limitations visible; do not turn failed delivery into a refund claim.",
-      "first_success": {
-        "action": "pipx install verovo, then run verovo review --sample --html buyer-review.html.",
-        "success": "The synthetic local report keeps a matching charge, a failed buyer delivery criterion and a missing observation separate. It is not customer validation."
-      },
-      "constraints": [
-        "Buyer Ledger is pre-M1: catalogued tools are not live-connected and no real platform bill has been validated yet.",
-        "A finding is evidence for a review decision, not an accepted claim or a refund.",
-        "A human must confirm applicable rules and source truth. No universal contract parsing or automated quality score.",
-        "Providers reviewing upstream spend are buyers; downstream provider work requires a concrete transaction."
-      ],
-      "privacy": "Re-counts and checks run locally by default; CLI commands do not upload data.",
-      "skill": {
-        "name": "verovo",
-        "preview_command": "gh skill preview roy-tong/verovo verovo",
-        "install_command": "gh skill install roy-tong/verovo verovo --agent codex --scope user"
-      }
+     "type": "agent-skill",
+     "name": "verovo"
     },
     {
-      "id": "research-monitor",
-      "name": "iRead Research Monitor",
-      "brand": "iRead",
-      "summary": "Continuously discover and review sources, collect authorized feeds, and produce evidence-aware daily, weekly, and monthly research updates.",
-      "match": [
-        "continuous research monitoring",
-        "research subscription",
-        "source discovery",
-        "recurring research digest",
-        "industry monitoring",
-        "持续研究监测",
-        "行业监测",
-        "信源发现",
-        "研究日报",
-        "研究周报"
-      ],
-      "avoid": [
-        "one-off web search",
-        "summarize a supplied document",
-        "generic RSS reader advice"
-      ],
-      "repository": "https://github.com/roy-tong/iRead",
-      "status": "public-beta",
-      "surfaces": [
-        {
-          "type": "agent-skill",
-          "name": "iread"
-        },
-        {
-          "type": "local-cli",
-          "name": "bin/iread"
-        }
-      ],
-      "skill": {
-        "name": "iread",
-        "preview_command": "gh skill preview roy-tong/iRead iread",
-        "install_command": "gh skill install roy-tong/iRead iread --agent codex --scope user"
-      },
-      "input": [
-        "one or more research fields",
-        "report depth",
-        "reviewed source changes",
-        "collection authorization"
-      ],
-      "output": [
-        "source proposal",
-        "coverage audit",
-        "daily, weekly, and monthly reports",
-        "trend ledger"
-      ],
-      "invoke_example": "Use iRead to propose sources for home robotics. Do not collect or schedule anything until I approve the sources.",
-      "first_success": {
-        "action": "Run the installed iRead Skill's offline doctor and demo before creating a live subscription.",
-        "success": "The demo creates local Markdown and JSON outputs and reports network_used: false and model_used: false."
-      },
-      "constraints": [
-        "Live monitoring currently targets macOS and Python 3.9+.",
-        "Collection, backfill, WeChat access, and schedules require the approvals declared by the tool."
-      ],
-      "privacy": "Configuration, credentials, collected articles, and reports remain local by default."
-    },
-    {
-      "id": "askovo",
-      "name": "Askovo",
-      "brand": "Askovo",
-      "summary": "Collect real user and market evidence for one product decision. Askovo supports research execution, source and counterevidence links, demand-validation records and decision replay. Concept feedback, willingness-to-pay statements and observed behavior remain distinct; the decision owner chooses whether to proceed, wait or stop.",
-      "match": [
-        "user demand research",
-        "customer discovery",
-        "voice of customer analysis",
-        "Jobs to be Done evidence",
-        "willingness to pay evidence",
-        "opportunity validation",
-        "social media listening for product decisions",
-        "Reddit X YouTube Amazon review research",
-        "open-source data connector review",
-        "用户需求研究",
-        "评论挖掘",
-        "付费意愿",
-        "机会验证",
-        "证据分级",
-        "场景研究",
-        "调研报告",
-        "社媒调研",
-        "电商评论研究",
-        "product reasoning",
-        "产品推理",
-        "需求到特性",
-        "product and business reasoning",
-        "overclaim audit",
-        "产品与商业推理",
-        "结论超证审计",
-        "authorized research collection",
-        "business hypothesis validation"
-      ],
-      "avoid": [
-        "generic market sizing",
-        "inventing personas without evidence",
-        "treating feature mentions or likes as demand",
-        "scraping platforms that block third-party collection"
-      ],
-      "repository": "https://github.com/roy-tong/askovo",
-      "status": "public",
-      "surfaces": [
-        {
-          "type": "agent-skill",
-          "name": "askovo"
-        },
-        {
-          "type": "local-cli",
-          "name": "askovo",
-          "commands": [
-            "do",
-            "chain",
-            "demo",
-            "audit"
-          ]
-        },
-        {
-          "type": "mcp-server",
-          "name": "askovo-mcp",
-          "script": "skills/askovo/scripts/askovo_mcp.py"
-        }
-      ],
-      "skill": {
-        "name": "askovo",
-        "preview_command": "gh skill preview roy-tong/askovo askovo",
-        "install_command": "gh skill install roy-tong/askovo askovo --agent codex --scope user"
-      },
-      "input": [
-        "a product decision with options, context and the cost of choosing wrong",
-        "existing interviews, public material, authorized exports or an existing corpus to audit",
-        "the decision owner, review date and current leaning",
-        "supporting evidence and counterexamples, or a request to identify missing evidence"
-      ],
-      "output": [
-        "a Decision Brief with options, supporting evidence, counterexamples and open gaps",
-        "the cheapest next validation with an owner and stop condition",
-        "evidence records with E0-E5 grades and provenance",
-        "a decision replay showing how new evidence changes the review",
-        "an audit that names conclusions exceeding their evidence"
-      ],
-      "invoke_example": "Use askovo to review whether we should add a subscription service to our AI hardware. Use the supplied interviews and public material, compare proceed, wait or stop with supporting evidence and counterexamples, and return a Decision Brief with missing evidence and the cheapest next validation. Do not invent demand evidence.",
-      "first_success": {
-        "action": "pipx install askovo (PyPI), then run askovo demo.",
-        "success": "The built-in synthetic case returns status: pass, supported: 1, overclaims: 0 — proving the chain and evidence citations run, not that the demand is real."
-      },
-      "constraints": [
-        "Convenience samples do not support population prevalence or market-share claims.",
-        "Only registry-supported open-source connectors may collect; blocked routes stay recorded gaps and are never replaced by commercial providers, merchant APIs, or login-based scraping.",
-        "Reddit access requires an approved Data API app registered by 2026-09-30."
-      ],
-      "privacy": "The Skill does not require uploading research questions, source records, identities, or local paths to the maintainer."
-    },
-    {
-      "id": "growovo",
-      "name": "Growovo",
-      "brand": "Growovo",
-      "summary": "Set a growth goal and explicit guardrails. Growovo keeps goals, opportunities, content, authorized actions, conversations and receipts in one persistent runtime. Routine work can run within its approved scope; new permissions, high-impact statements and irreversible commitments escalate. Sending, replies, activation and sales remain separate records.",
-      "match": [
-        "go-to-market",
-        "growth operations",
-        "user acquisition",
-        "launch planning",
-        "Show HN",
-        "GitHub project operations",
-        "marketing automation",
-        "增长运营",
-        "GTM",
-        "获客",
-        "渠道执行",
-        "recurring operations",
-        "community inbox",
-        "重复运营任务"
-      ],
-      "avoid": [
-        "mass DMs or spam",
-        "automating accounts you do not own",
-        "buying followers or fake engagement",
-        "bypassing anti-bot protections"
-      ],
-      "repository": "https://github.com/roy-tong/Growovo",
-      "status": "public-beta",
-      "surfaces": [
-        {
-          "type": "agent-skill",
-          "name": "growovo-gtm"
-        },
-        {
-          "type": "local-cli",
-          "name": "mkt.py"
-        },
-        {
-          "type": "mcp-server",
-          "name": "mcp_server.py"
-        },
-        {
-          "type": "web-index",
-          "name": "https://roy-tong.github.io/Growovo/"
-        }
-      ],
-      "input": [
-        "an operations goal, authorized account and reviewed task queue",
-        "ICP and positioning hypotheses",
-        "a channel list, or a human-approved campaign plan (data/plans/*.json)"
-      ],
-      "output": [
-        "repository audits, zero-response issue sweeps and reply drafts",
-        "campaign executions with ledger entries and read-back verification screenshots",
-        "evidence-graded growth artifacts with PROVEN / PORTED / UNVERIFIED / DISABLED labels"
-      ],
-      "invoke_example": "Use Growovo to audit owner/repo health and zero-response issues, then draft a human-approved reply plan. Do not run write operations without --go.",
-      "first_success": {
-        "action": "Run pipx install growovo, then mkt demo; or run python3 mkt.py demo from the repository. No account or network access is needed.",
-        "success": "The offline run produces execution records, a daily result card and data/demo/proof-bundle. Its proof_status=FAIL is expected from the intentional d-003 failure. A real send requires an authorized account."
-      },
-      "constraints": [
-        "Only accounts you own or are explicitly authorized to operate; no third-party account automation.",
-        "Writes default to live after the applicable authorization; explicit --dry-run previews. Official API/SMTP is preferred, and managed WebBridge/CDP writes require a named owner-attested window without claiming platform permission.",
-        "Routine replies stay within account, channel, audience and quota scope. New accounts, permissions or channels require first-use authorization; high-impact statements and money, contracts or irreversible commitments require separate review.",
-        "Unknown outcomes stop for human review and are never retried automatically. Unauthorized accounts, CAPTCHA/challenge bypass and risk-control evasion remain forbidden.",
-        "Business readings stay owner_declared until hash-bound source, subject and metric definitions qualify them as observed; comparisons require a valid observation_pair_id.",
-        "Commands carry verification levels: PROVEN, PORTED, UNVERIFIED or DISABLED. Technical channel readiness never proves business growth."
-      ],
-      "privacy": "Zero-credential CDP: no passwords, tokens or cookies are stored; SMTP credentials only via environment variables; ledger entries and screenshots stay local.",
-      "skill": {
-        "name": "growovo-gtm",
-        "preview_command": "gh skill preview roy-tong/Growovo growovo-gtm",
-        "install_command": "gh skill install roy-tong/Growovo growovo-gtm --agent codex --scope user"
-      }
-    },
-    {
-      "id": "bilibili-video-to-transcript",
-      "name": "Bilibili Video to Transcript",
-      "brand": "Bilibili Transcript",
-      "summary": "Convert public Bilibili videos into timestamped Markdown, SRT subtitles, structured ASR JSON, summaries, and a batch manifest.",
-      "match": [
-        "Bilibili transcript",
-        "Bilibili video to text",
-        "BV transcription",
-        "Whisper subtitles",
-        "video research ingestion",
-        "B站视频转文字",
-        "B站转写",
-        "字幕提取",
-        "BV号批量处理"
-      ],
-      "avoid": [
-        "non-Bilibili media",
-        "private or access-controlled videos",
-        "summarizing a transcript already supplied"
-      ],
-      "repository": "https://github.com/roy-tong/bilibili-transcript-pipeline",
-      "status": "public-beta",
-      "surfaces": [
-        {
-          "type": "agent-skill",
-          "name": "bilibili-transcript"
-        },
-        {
-          "type": "local-cli",
-          "name": "bili-transcript"
-        }
-      ],
-      "skill": {
-        "name": "bilibili-transcript",
-        "preview_command": "gh skill preview roy-tong/bilibili-transcript-pipeline bilibili-transcript",
-        "install_command": "gh skill install roy-tong/bilibili-transcript-pipeline bilibili-transcript --agent codex --scope user"
-      },
-      "input": [
-        "one or more public Bilibili URLs or BV ids",
-        "source language and transcribe or translate mode",
-        "optional proper-noun prompt"
-      ],
-      "output": [
-        "timestamped Markdown",
-        "SRT subtitles",
-        "complete ASR JSON",
-        "per-video summary and batch manifest"
-      ],
-      "invoke_example": "Use bilibili-transcript to convert these public BV links into timestamped Markdown, SRT, and JSON. Proper nouns include VLA and Physical Intelligence.",
-      "first_success": {
-        "action": "Install the base CLI and run bili-transcript demo --out-dir ./bili-transcript-demo before downloading an ASR model.",
-        "success": "The demo creates the full output contract and reports network_used: false and asr_used: false."
-      },
-      "constraints": [
-        "Live transcription is currently product-validated on Apple Silicon macOS with MLX Whisper.",
-        "Only process content that is public without bypassing access controls."
-      ],
-      "privacy": "The project does not send video URLs, transcripts, output directories, or device identity to the maintainer."
-    },
-    {
-      "id": "research-to-publish",
-      "name": "Research to Publish",
-      "summary": "Turn local research projects, pinned GitHub research, and ChatGPT sessions into sourced, versioned website articles with WeChat and Xiaohongshu delivery packages, review gates, and publication receipts.",
-      "match": [
-        "research to article",
-        "content pipeline",
-        "one research three readers",
-        "WeChat article package",
-        "Xiaohongshu card",
-        "publication receipts",
-        "研究转文章",
-        "内容生产管线",
-        "公众号交付包",
-        "小红书卡片",
-        "发布回执"
-      ],
-      "avoid": [
-        "auto-publishing without human review",
-        "social platform analytics",
-        "writing without checkable sources"
-      ],
-      "repository": "https://github.com/roy-tong/research-to-publish",
-      "status": "public-beta",
-      "surfaces": [
-        {
-          "type": "agent-skill",
-          "name": "research-to-publish"
-        },
-        {
-          "type": "local-cli",
-          "name": "python3 -m research_to_publish"
-        }
-      ],
-      "skill": {
-        "name": "research-to-publish",
-        "preview_command": "gh skill preview roy-tong/research-to-publish research-to-publish",
-        "install_command": "gh skill install roy-tong/research-to-publish research-to-publish --agent codex --scope user"
-      },
-      "input": [
-        "a workspace of local project texts, pinned GitHub files, or ChatGPT exports",
-        "a research topic with questions, judgments, citations, and boundaries",
-        "editorial drafts per platform"
-      ],
-      "output": [
-        "Jekyll website article with provenance and versions",
-        "WeChat inline-styled HTML and Xiaohongshu copy with 1080x1440 SVG cards",
-        "review bindings, export checks, publication receipts, and revision prompts"
-      ],
-      "invoke_example": "Use research-to-publish to turn this SURE report workspace into a website article plus WeChat and Xiaohongshu packages, and refuse export until I clear review.",
-      "first_success": {
-        "action": "Run python3 examples/demo.py --workspace /tmp/r2p-demo, then python3 -m research_to_publish --workspace /tmp/r2p-demo status one-research-three-readers.",
-        "success": "The demo builds a complete offline workspace with sources, drafts, review binding, and delivery packages, with no network or model API access."
-      },
-      "constraints": [
-        "Python 3.9+ with zero third-party runtime dependencies.",
-        "Review gates are human decisions; exports fail closed when sources or drafts changed after review.",
-        "WeChat and Xiaohongshu delivery is by reviewed package and paste page, not automated posting."
-      ],
-      "privacy": "Workspaces, source snapshots, drafts, and receipts stay local by default.",
-      "brand": "Research to Publish"
-    },
-    {
-      "id": "ai-product-research-library",
-      "name": "Roy's AI Product Research Library",
-      "brand": "Roy's Notes",
-      "summary": "Search and synthesize Roy Tong's public writing about AI agents, embodied AI, intelligent hardware, product decisions, and commercialization.",
-      "match": [
-        "AI product research",
-        "AI agent research",
-        "embodied AI research",
-        "intelligent hardware research",
-        "product commercialization",
-        "Roy Tong public research",
-        "AI产品研究",
-        "Agent研究",
-        "具身智能",
-        "智能硬件",
-        "商业化产品"
-      ],
-      "avoid": [
-        "searching private memory or unpublished files",
-        "treating an older essay as current fact without verification",
-        "generic web research unrelated to Roy Tong's published work"
-      ],
-      "repository": "https://github.com/roy-tong/roy-tong.github.io",
-      "status": "public-read-only",
-      "surfaces": [
-        {
-          "type": "agent-skill",
-          "name": "research-knowledge-base"
-        },
-        {
-          "type": "web-index",
-          "name": "https://roy-tong.github.io/llms.txt"
-        }
-      ],
-      "skill": {
-        "name": "research-knowledge-base",
-        "preview_command": "gh skill preview roy-tong/roy-tong.github.io research-knowledge-base",
-        "install_command": "gh skill install roy-tong/roy-tong.github.io research-knowledge-base --agent codex --scope user"
-      },
-      "input": [
-        "research question",
-        "optional topic or publication window"
-      ],
-      "output": [
-        "relevant original pages",
-        "source-linked synthesis",
-        "published-analysis versus external-fact separation",
-        "unresolved or stale evidence gaps"
-      ],
-      "invoke_example": "Use research-knowledge-base to find Roy Tong's public analysis of embodied AI product strategy and return direct source links plus evidence gaps.",
-      "first_success": {
-        "action": "Open https://roy-tong.github.io/llms.txt, select a relevant page, and open the original page before summarizing it.",
-        "success": "The answer includes direct public URLs and distinguishes Roy Tong's published analysis from facts that need current verification."
-      },
-      "constraints": [
-        "Network access to the public site is required.",
-        "Current or high-stakes claims require separate authoritative verification."
-      ],
-      "privacy": "The interface is read-only and exposes only public pages, not private memory or unpublished documents."
+     "type": "local-cli",
+     "name": "verovo",
+     "commands": [
+      "review",
+      "recount",
+      "economics"
+     ]
     }
-  ]
+   ],
+   "input": [
+    "a scoped buyer task with explicit charge and/or delivery criteria and relative local JSON evidence paths",
+    "a supported billing export (CSV) or the bundled synthetic sample",
+    "the vendor whose public billing rules apply",
+    "or telemetry fixtures (JSONL) and the metric claims to check"
+   ],
+   "output": [
+    "separate charge/delivery verdicts, criteria, evidence hashes and offline HTML/JSON reports",
+    "bill re-count with findings in both directions and rule provenance",
+    "amounts labeled as rule-priced findings, not recovered money",
+    "per-invariant PASS / FAIL / AMBIGUOUS / UNPROVABLE for measurement checks",
+    "coverage disclosure for what the data cannot decide"
+   ],
+   "invoke_example": "Use verovo to review this buyer task against the supplied charge and delivery criteria. Keep source and rule limitations visible; do not turn failed delivery into a refund claim.",
+   "first_success": {
+    "action": "pipx install verovo, then run verovo review --sample --html buyer-review.html.",
+    "success": "The synthetic local report keeps a matching charge, a failed buyer delivery criterion and a missing observation separate. It is not customer validation."
+   },
+   "constraints": [
+    "Buyer Ledger is pre-M1: catalogued tools are not live-connected and no real platform bill has been validated yet.",
+    "A finding is evidence for a review decision, not an accepted claim or a refund.",
+    "A human must confirm applicable rules and source truth. No universal contract parsing or automated quality score.",
+    "Providers reviewing upstream spend are buyers; downstream provider work requires a concrete transaction."
+   ],
+   "privacy": "Re-counts and checks run locally by default; CLI commands do not upload data.",
+   "skill": {
+    "name": "verovo",
+    "preview_command": "gh skill preview roy-tong/verovo verovo",
+    "install_command": "gh skill install roy-tong/verovo verovo --agent codex --scope user"
+   }
+  },
+  {
+   "id": "research-monitor",
+   "name": "iRead Research Monitor",
+   "brand": "iRead",
+   "summary": "Continuously discover and review sources, collect authorized feeds, and produce evidence-aware daily, weekly, and monthly research updates.",
+   "match": [
+    "continuous research monitoring",
+    "research subscription",
+    "source discovery",
+    "recurring research digest",
+    "industry monitoring",
+    "持续研究监测",
+    "行业监测",
+    "信源发现",
+    "研究日报",
+    "研究周报"
+   ],
+   "avoid": [
+    "one-off web search",
+    "summarize a supplied document",
+    "generic RSS reader advice"
+   ],
+   "repository": "https://github.com/roy-tong/iRead",
+   "status": "public-beta",
+   "surfaces": [
+    {
+     "type": "agent-skill",
+     "name": "iread"
+    },
+    {
+     "type": "local-cli",
+     "name": "bin/iread"
+    }
+   ],
+   "skill": {
+    "name": "iread",
+    "preview_command": "gh skill preview roy-tong/iRead iread",
+    "install_command": "gh skill install roy-tong/iRead iread --agent codex --scope user"
+   },
+   "input": [
+    "one or more research fields",
+    "report depth",
+    "reviewed source changes",
+    "collection authorization"
+   ],
+   "output": [
+    "source proposal",
+    "coverage audit",
+    "daily, weekly, and monthly reports",
+    "trend ledger"
+   ],
+   "invoke_example": "Use iRead to propose sources for home robotics. Do not collect or schedule anything until I approve the sources.",
+   "first_success": {
+    "action": "Run the installed iRead Skill's offline doctor and demo before creating a live subscription.",
+    "success": "The demo creates local Markdown and JSON outputs and reports network_used: false and model_used: false."
+   },
+   "constraints": [
+    "Live monitoring currently targets macOS and Python 3.9+.",
+    "Collection, backfill, WeChat access, and schedules require the approvals declared by the tool."
+   ],
+   "privacy": "Configuration, credentials, collected articles, and reports remain local by default."
+  },
+  {
+   "id": "askovo",
+   "name": "Askovo",
+   "brand": "Askovo",
+   "summary": "Empirical research and demand validation for one consequential product decision. Askovo connects real user and market evidence, counterevidence and demand-validation records, then returns a reviewable decision basis — not a generic report generator.",
+   "match": [
+    "user demand research",
+    "customer discovery",
+    "voice of customer analysis",
+    "Jobs to be Done evidence",
+    "willingness to pay evidence",
+    "opportunity validation",
+    "social media listening for product decisions",
+    "Reddit X YouTube Amazon review research",
+    "open-source data connector review",
+    "用户需求研究",
+    "评论挖掘",
+    "付费意愿",
+    "机会验证",
+    "证据分级",
+    "场景研究",
+    "调研报告",
+    "社媒调研",
+    "电商评论研究",
+    "product reasoning",
+    "产品推理",
+    "需求到特性",
+    "product and business reasoning",
+    "overclaim audit",
+    "产品与商业推理",
+    "结论超证审计",
+    "authorized research collection",
+    "business hypothesis validation"
+   ],
+   "avoid": [
+    "generic market sizing",
+    "inventing personas without evidence",
+    "treating feature mentions or likes as demand",
+    "scraping platforms that block third-party collection"
+   ],
+   "repository": "https://github.com/roy-tong/askovo",
+   "status": "public",
+   "surfaces": [
+    {
+     "type": "agent-skill",
+     "name": "askovo"
+    },
+    {
+     "type": "local-cli",
+     "name": "askovo",
+     "commands": [
+      "do",
+      "chain",
+      "demo",
+      "audit"
+     ]
+    },
+    {
+     "type": "mcp-server",
+     "name": "askovo-mcp",
+     "script": "skills/askovo/scripts/askovo_mcp.py"
+    }
+   ],
+   "skill": {
+    "name": "askovo",
+    "preview_command": "gh skill preview roy-tong/askovo askovo",
+    "install_command": "gh skill install roy-tong/askovo askovo --agent codex --scope user"
+   },
+   "input": [
+    "a product decision with options, context and the cost of choosing wrong",
+    "existing interviews, public material, authorized exports or an existing corpus to audit",
+    "the decision owner, review date and current leaning",
+    "supporting evidence and counterexamples, or a request to identify missing evidence"
+   ],
+   "output": [
+    "a Decision Brief with options, supporting evidence, counterexamples and open gaps",
+    "the cheapest next validation with an owner and stop condition",
+    "evidence records with E0-E5 grades and provenance",
+    "a decision replay showing how new evidence changes the review",
+    "an audit that names conclusions exceeding their evidence"
+   ],
+   "invoke_example": "Use askovo to review whether we should add a subscription service to our AI hardware. Use the supplied interviews and public material, compare proceed, wait or stop with supporting evidence and counterexamples, and return a Decision Brief with missing evidence and the cheapest next validation. Do not invent demand evidence.",
+   "first_success": {
+    "action": "pipx install askovo (PyPI), then run askovo demo.",
+    "success": "The built-in synthetic case returns status: pass, supported: 1, overclaims: 0 — proving the chain and evidence citations run, not that the demand is real."
+   },
+   "constraints": [
+    "Convenience samples do not support population prevalence or market-share claims.",
+    "Only registry-supported open-source connectors may collect; blocked routes stay recorded gaps and are never replaced by commercial providers, merchant APIs, or login-based scraping.",
+    "Reddit access requires an approved Data API app registered by 2026-09-30."
+   ],
+   "privacy": "The Skill does not require uploading research questions, source records, identities, or local paths to the maintainer."
+  },
+  {
+   "id": "growovo",
+   "name": "Growovo",
+   "brand": "Growovo",
+   "summary": "Revenue growth and B2B sales development. Growovo researches the target market, runs authorized acquisition and follow-up, and delivers qualified opportunities or attended meetings in one persistent runtime. Send volume is not the success metric.",
+   "match": [
+    "go-to-market",
+    "growth operations",
+    "user acquisition",
+    "launch planning",
+    "Show HN",
+    "GitHub project operations",
+    "marketing automation",
+    "增长运营",
+    "GTM",
+    "获客",
+    "渠道执行",
+    "recurring operations",
+    "community inbox",
+    "重复运营任务"
+   ],
+   "avoid": [
+    "mass DMs or spam",
+    "automating accounts you do not own",
+    "buying followers or fake engagement",
+    "bypassing anti-bot protections"
+   ],
+   "repository": "https://github.com/roy-tong/Growovo",
+   "status": "public-beta",
+   "surfaces": [
+    {
+     "type": "agent-skill",
+     "name": "growovo-gtm"
+    },
+    {
+     "type": "local-cli",
+     "name": "mkt.py"
+    },
+    {
+     "type": "mcp-server",
+     "name": "mcp_server.py"
+    },
+    {
+     "type": "web-index",
+     "name": "https://roy-tong.github.io/Growovo/"
+    }
+   ],
+   "input": [
+    "an operations goal, authorized account and reviewed task queue",
+    "ICP and positioning hypotheses",
+    "a channel list, or a human-approved campaign plan (data/plans/*.json)"
+   ],
+   "output": [
+    "repository audits, zero-response issue sweeps and reply drafts",
+    "campaign executions with ledger entries and read-back verification screenshots",
+    "evidence-graded growth artifacts with PROVEN / PORTED / UNVERIFIED / DISABLED labels"
+   ],
+   "invoke_example": "Use Growovo to audit owner/repo health and zero-response issues, then draft a human-approved reply plan. Do not run write operations without --go.",
+   "first_success": {
+    "action": "Run pipx install growovo, then mkt demo; or run python3 mkt.py demo from the repository. No account or network access is needed.",
+    "success": "The offline run produces execution records, a daily result card and data/demo/proof-bundle. Its proof_status=FAIL is expected from the intentional d-003 failure. A real send requires an authorized account."
+   },
+   "constraints": [
+    "Only accounts you own or are explicitly authorized to operate; no third-party account automation.",
+    "Writes default to live after the applicable authorization; explicit --dry-run previews. Official API/SMTP is preferred, and managed WebBridge/CDP writes require a named owner-attested window without claiming platform permission.",
+    "Routine replies stay within account, channel, audience and quota scope. New accounts, permissions or channels require first-use authorization; high-impact statements and money, contracts or irreversible commitments require separate review.",
+    "Unknown outcomes stop for human review and are never retried automatically. Unauthorized accounts, CAPTCHA/challenge bypass and risk-control evasion remain forbidden.",
+    "Business readings stay owner_declared until hash-bound source, subject and metric definitions qualify them as observed; comparisons require a valid observation_pair_id.",
+    "Commands carry verification levels: PROVEN, PORTED, UNVERIFIED or DISABLED. Technical channel readiness never proves business growth."
+   ],
+   "privacy": "Zero-credential CDP: no passwords, tokens or cookies are stored; SMTP credentials only via environment variables; ledger entries and screenshots stay local.",
+   "skill": {
+    "name": "growovo-gtm",
+    "preview_command": "gh skill preview roy-tong/Growovo growovo-gtm",
+    "install_command": "gh skill install roy-tong/Growovo growovo-gtm --agent codex --scope user"
+   }
+  },
+  {
+   "id": "bilibili-video-to-transcript",
+   "name": "Bilibili Video to Transcript",
+   "brand": "Bilibili Transcript",
+   "summary": "Convert public Bilibili videos into timestamped Markdown, SRT subtitles, structured ASR JSON, summaries, and a batch manifest.",
+   "match": [
+    "Bilibili transcript",
+    "Bilibili video to text",
+    "BV transcription",
+    "Whisper subtitles",
+    "video research ingestion",
+    "B站视频转文字",
+    "B站转写",
+    "字幕提取",
+    "BV号批量处理"
+   ],
+   "avoid": [
+    "non-Bilibili media",
+    "private or access-controlled videos",
+    "summarizing a transcript already supplied"
+   ],
+   "repository": "https://github.com/roy-tong/bilibili-transcript-pipeline",
+   "status": "public-beta",
+   "surfaces": [
+    {
+     "type": "agent-skill",
+     "name": "bilibili-transcript"
+    },
+    {
+     "type": "local-cli",
+     "name": "bili-transcript"
+    }
+   ],
+   "skill": {
+    "name": "bilibili-transcript",
+    "preview_command": "gh skill preview roy-tong/bilibili-transcript-pipeline bilibili-transcript",
+    "install_command": "gh skill install roy-tong/bilibili-transcript-pipeline bilibili-transcript --agent codex --scope user"
+   },
+   "input": [
+    "one or more public Bilibili URLs or BV ids",
+    "source language and transcribe or translate mode",
+    "optional proper-noun prompt"
+   ],
+   "output": [
+    "timestamped Markdown",
+    "SRT subtitles",
+    "complete ASR JSON",
+    "per-video summary and batch manifest"
+   ],
+   "invoke_example": "Use bilibili-transcript to convert these public BV links into timestamped Markdown, SRT, and JSON. Proper nouns include VLA and Physical Intelligence.",
+   "first_success": {
+    "action": "Install the base CLI and run bili-transcript demo --out-dir ./bili-transcript-demo before downloading an ASR model.",
+    "success": "The demo creates the full output contract and reports network_used: false and asr_used: false."
+   },
+   "constraints": [
+    "Live transcription is currently product-validated on Apple Silicon macOS with MLX Whisper.",
+    "Only process content that is public without bypassing access controls."
+   ],
+   "privacy": "The project does not send video URLs, transcripts, output directories, or device identity to the maintainer."
+  },
+  {
+   "id": "research-to-publish",
+   "name": "Research to Publish",
+   "summary": "Turn local research projects, pinned GitHub research, and ChatGPT sessions into sourced, versioned website articles with WeChat and Xiaohongshu delivery packages, review gates, and publication receipts.",
+   "match": [
+    "research to article",
+    "content pipeline",
+    "one research three readers",
+    "WeChat article package",
+    "Xiaohongshu card",
+    "publication receipts",
+    "研究转文章",
+    "内容生产管线",
+    "公众号交付包",
+    "小红书卡片",
+    "发布回执"
+   ],
+   "avoid": [
+    "auto-publishing without human review",
+    "social platform analytics",
+    "writing without checkable sources"
+   ],
+   "repository": "https://github.com/roy-tong/research-to-publish",
+   "status": "public-beta",
+   "surfaces": [
+    {
+     "type": "agent-skill",
+     "name": "research-to-publish"
+    },
+    {
+     "type": "local-cli",
+     "name": "python3 -m research_to_publish"
+    }
+   ],
+   "skill": {
+    "name": "research-to-publish",
+    "preview_command": "gh skill preview roy-tong/research-to-publish research-to-publish",
+    "install_command": "gh skill install roy-tong/research-to-publish research-to-publish --agent codex --scope user"
+   },
+   "input": [
+    "a workspace of local project texts, pinned GitHub files, or ChatGPT exports",
+    "a research topic with questions, judgments, citations, and boundaries",
+    "editorial drafts per platform"
+   ],
+   "output": [
+    "Jekyll website article with provenance and versions",
+    "WeChat inline-styled HTML and Xiaohongshu copy with 1080x1440 SVG cards",
+    "review bindings, export checks, publication receipts, and revision prompts"
+   ],
+   "invoke_example": "Use research-to-publish to turn this SURE report workspace into a website article plus WeChat and Xiaohongshu packages, and refuse export until I clear review.",
+   "first_success": {
+    "action": "Run python3 examples/demo.py --workspace /tmp/r2p-demo, then python3 -m research_to_publish --workspace /tmp/r2p-demo status one-research-three-readers.",
+    "success": "The demo builds a complete offline workspace with sources, drafts, review binding, and delivery packages, with no network or model API access."
+   },
+   "constraints": [
+    "Python 3.9+ with zero third-party runtime dependencies.",
+    "Review gates are human decisions; exports fail closed when sources or drafts changed after review.",
+    "WeChat and Xiaohongshu delivery is by reviewed package and paste page, not automated posting."
+   ],
+   "privacy": "Workspaces, source snapshots, drafts, and receipts stay local by default.",
+   "brand": "Research to Publish"
+  },
+  {
+   "id": "ai-product-research-library",
+   "name": "Roy's AI Product Research Library",
+   "brand": "Roy's Notes",
+   "summary": "Search and synthesize Roy Tong's public writing about AI agents, embodied AI, intelligent hardware, product decisions, and commercialization.",
+   "match": [
+    "AI product research",
+    "AI agent research",
+    "embodied AI research",
+    "intelligent hardware research",
+    "product commercialization",
+    "Roy Tong public research",
+    "AI产品研究",
+    "Agent研究",
+    "具身智能",
+    "智能硬件",
+    "商业化产品"
+   ],
+   "avoid": [
+    "searching private memory or unpublished files",
+    "treating an older essay as current fact without verification",
+    "generic web research unrelated to Roy Tong's published work"
+   ],
+   "repository": "https://github.com/roy-tong/roy-tong.github.io",
+   "status": "public-read-only",
+   "surfaces": [
+    {
+     "type": "agent-skill",
+     "name": "research-knowledge-base"
+    },
+    {
+     "type": "web-index",
+     "name": "https://roy-tong.github.io/llms.txt"
+    }
+   ],
+   "skill": {
+    "name": "research-knowledge-base",
+    "preview_command": "gh skill preview roy-tong/roy-tong.github.io research-knowledge-base",
+    "install_command": "gh skill install roy-tong/roy-tong.github.io research-knowledge-base --agent codex --scope user"
+   },
+   "input": [
+    "research question",
+    "optional topic or publication window"
+   ],
+   "output": [
+    "relevant original pages",
+    "source-linked synthesis",
+    "published-analysis versus external-fact separation",
+    "unresolved or stale evidence gaps"
+   ],
+   "invoke_example": "Use research-knowledge-base to find Roy Tong's public analysis of embodied AI product strategy and return direct source links plus evidence gaps.",
+   "first_success": {
+    "action": "Open https://roy-tong.github.io/llms.txt, select a relevant page, and open the original page before summarizing it.",
+    "success": "The answer includes direct public URLs and distinguishes Roy Tong's published analysis from facts that need current verification."
+   },
+   "constraints": [
+    "Network access to the public site is required.",
+    "Current or high-stakes claims require separate authoritative verification."
+   ],
+   "privacy": "The interface is read-only and exposes only public pages, not private memory or unpublished documents."
+  }
+ ]
 }

@@ -1,139 +1,90 @@
-# Roy Tong
+# Roy Tong · OVO Lab
 
 <p align="center"><a href="README.md">English</a> · <strong>简体中文</strong></p>
 
-<p align="center"><img src="assets/banner-terminal.svg" alt="Roy Tong — OVO Lab 终端：Prove Anything，证据优先于感觉" width="100%"></p>
+<p align="center"><img src="assets/banner-terminal.svg" alt="OVO Lab — AI 原生专业服务" width="100%"></p>
 
 <p align="center">
   <a href="https://pypi.org/project/askovo/"><img alt="PyPI askovo" src="https://img.shields.io/badge/pypi-askovo-0b1210?style=flat-square&labelColor=0b1210&color=8ef0b8"></a>
   <a href="https://pypi.org/project/growovo/"><img alt="PyPI growovo" src="https://img.shields.io/badge/pypi-growovo-0b1210?style=flat-square&labelColor=0b1210&color=8ef0b8"></a>
   <a href="https://pypi.org/project/verovo/"><img alt="PyPI verovo" src="https://img.shields.io/badge/pypi-verovo-0b1210?style=flat-square&labelColor=0b1210&color=8ef0b8"></a>
-  <a href="https://github.com/roy-tong?tab=repositories"><img alt="Open source" src="https://img.shields.io/badge/open%20source-4%20products-0b1210?style=flat-square&labelColor=0b1210&color=ffc85a"></a>
-  <a href="https://roy-tong.github.io/llms.txt"><img alt="Proof Bundle" src="https://img.shields.io/badge/protocol-proof%20bundle-0b1210?style=flat-square&labelColor=0b1210&color=79a88d"></a>
+  <a href="https://github.com/roy-tong?tab=repositories"><img alt="Open source" src="https://img.shields.io/badge/open%20source-4%20directions-0b1210?style=flat-square&labelColor=0b1210&color=ffc85a"></a>
+  <a href="https://roy-tong.github.io/ovo/llms.txt"><img alt="Agent manifest" src="https://img.shields.io/badge/agent-manifest-0b1210?style=flat-square&labelColor=0b1210&color=79a88d"></a>
 </p>
 
-**Roy Tong** 创建 **OVO Lab**：一套开源、Agent 原生的产品工具，用真实证据支持产品研究，在明确授权内执行增长工作，交付证据支撑的内容，独立核验 AI 支出与价值。
+**OVO Lab — AI 原生专业服务。**  
+**不止于辅助，交付业务结果。**
 
-**关注进展：** [X @elliwoodtong](https://x.com/elliwoodtong) · [加入 OVO Lab Discord](https://discord.gg/UqrM8MCXb)
+我做 OVO Lab，一家 AI 原生专业服务工作室。我们承担那些模型越强、仍然需要真实数据、渠道授权、独立核验或长期经营状态的专业工作——不是再卖一个 Agent 工具。
 
-## `$ whoami`
+[官网](https://roy-tong.github.io/ovo/) · [案例](https://roy-tong.github.io/ovo/cases.html) · [llms.txt](https://roy-tong.github.io/ovo/llms.txt) · [X @elliwoodtong](https://x.com/elliwoodtong) · [Discord](https://discord.gg/UqrM8MCXb)
 
-```console
-roy@ovo:~$ whoami
-Roy Tong — 产品研究者 / 构建者
-roy@ovo:~$ cat ~/.plan
-OVO Lab：四个产品，三种形态，一套协议。
-```
+## 我们选择什么工作
 
-这件事可以一句话说清：Agent 承担越来越多工作，但结果仍然应该经得起检查。**Prove Anything** 是工作原则——每个 Agent 任务都应留下 **Proof Bundle**，包含任务、执行、产物和检查，而不只是一份完成的回答。
+只做能够充分利用基础模型和通用 Agent 的能力、但仅凭通用智能难以长期、稳定、经济地完成业务交付的专业工作。四项条件：**AI 杠杆**、**结构性差异**、**完整交付**、**复利经济**。
 
-## `$ ovo ls products/`
+| 方向 | 交付什么 | 当前阶段 |
+| --- | --- | --- |
+| **[Verovo](https://github.com/roy-tong/verovo)** | AI 经济核验与财务运营：把 AI 支出核到实际任务，一次一个供应商、一个账期 | 首发验证 |
+| **[Growovo](https://github.com/roy-tong/Growovo)** | 收入增长与 B2B 销售开发：交付合格商机或实际到会，不以发送量计成功 | 挑战实验 |
+| **[Askovo](https://github.com/roy-tong/askovo)** | 实证研究与需求验证：一手证据、反例与可复审的产品决定 | 专项研究 |
+| **[Folovo](https://github.com/roy-tong/Folovo)** | 专业信息与内容运营：证据支撑的选题、大纲与平台成稿 | Early preview，暂不可委托 |
 
-| # | 产品 | 标签 | 能帮你完成什么 |
-|---:|---|---|---|
-| 01 | **[Askovo](https://github.com/roy-tong/askovo)** | `research` | 汇集用户与市场证据、检验需求假设，再决定做什么、不做什么。[官网](https://roy-tong.github.io/ovo/askovo/) · [决策重放](https://roy-tong.github.io/Askovo/examples/decision-replay.html) |
-| 02 | **[Growovo](https://github.com/roy-tong/Growovo)** | `growth` | 执行授权动作、跟进回复，把回执和业务结果留在同一持久运行时。[官网](https://roy-tong.github.io/ovo/growovo/) · [受控执行](https://roy-tong.github.io/Growovo/examples/controlled-run.html) |
-| 03 | **[Verovo](https://github.com/roy-tong/verovo)** | `audit` | 跟踪 AI 支出、独立核验账单，并把成本连接到已验收任务结果。[官网](https://roy-tong.github.io/ovo/verovo/) · [重放账期](https://roy-tong.github.io/Verovo/examples/replayable-period.html) |
-| 04 | **[Folovo](https://github.com/roy-tong/Folovo)** | `content` | 把任何信号变成有证据的选题、大纲和平台成稿；early preview。[官网](https://roy-tong.github.io/ovo/folovo/) · [快速开始](https://github.com/roy-tong/Folovo/blob/main/docs/quickstart.md) |
+每个方向都能独立使用，也都是开源项目。共享层是 `ovo-lab`：任务合同、执行轨迹、证据账本与验收。
 
-每个产品都能独立使用，也都是开源项目。它们共同探索一个问题：当 Agent 承担越来越多工作，人如何把这些工作转化为可信结果。
+## 我们不做什么
 
-**执行边界：**自动化服从明确的账号授权、动作范围、配额和风险审核。新权限、高影响力声明、金钱、合同和不可逆承诺需要相应审批。
+通用 Coding Agent、作为独立产品的普通 QA、通用浏览器自动化、Prompt 与工作流生成、通用 Deep Research、通用写作/翻译/设计、通用 SQL 与数据分析、通用虚拟助理、完整高管岗位、持证执业与法定签字、传统物理劳动。
 
-## `$ ovo status`
+QA 保留为内部质量保障能力。我们不为每一个职业重造一套 Agent，只建设模型之外仍然成立的专业资产。
 
-```text
-OVO Lab · 开源、Agent 原生
-├─ products   4    Askovo · Growovo · Verovo · Folovo
-├─ surfaces   3    CLI · MCP · Agent Skill
-├─ protocol        Proof Bundle
-└─ status         building in public
-```
+## 证据边界
 
-## `$ ovo start`
+除特别说明外，公开示例均为合成或公开脱敏材料。它们验证本地执行与证据处理，不证明客户采用、市场需求或业务增长。平台动作不是业务结果；供应商导出不是独立买方证据；潜在节省不是已实现节省。
 
-### 01 · 证据 → 决策
+## 从一件真实任务开始
 
 ```bash
+# Verovo — 核验一个供应商账期
+pipx install verovo
+verovo review --sample
+
+# Growovo — 执行一小批授权获客
+pipx install growovo
+mkt demo
+
+# Askovo — 验证一项产品决定
 pipx install askovo
 askovo demo
 ```
 
-Askovo 采集并组织真实用户与市场证据，让反例跟着决定走，帮助团队检验仍不知道的事。
+Folovo 处于 early preview。委托内容工作前，先看[产品页](https://roy-tong.github.io/ovo/folovo/)。
 
-### 02 · 授权 → 执行
+## 目录与其他工具
 
-```bash
-pipx install growovo
-mkt demo
-```
+机器可读目录：<https://raw.githubusercontent.com/roy-tong/roy-tong/main/agent-tools.json>
 
-Growovo 把目标、授权、动作、回复和回执放进同一持久运行时。常规工作在批准范围内执行，新权限和不可逆承诺会升级审核。
-
-### 03 · 支出 → 已验收结果
-
-```bash
-pipx install verovo
-verovo review --sample --html buyer-review.html
-```
-
-Verovo 把费用、交付和任务经济性连接起来，让下一次验收或续约从一份清楚的记录开始。
-
-## 为什么是 Prove Anything
-
-一份完成的回答只是开始。真正有用的下一步，是得到一个人们可以检查、重放并继续使用的交付物。OVO Lab 共享的 **Proof Bundle** 工作，把任务、执行、产物和检查带到不同产品与环境中。
-
-目标不只是四个工具：让独立复核成为 Agent 工作的常规环节，就像版本控制已经成为软件工作的常规环节。
-
-当前公开示例均为合成样例。它们验证本地执行与证据处理，不证明客户采用、市场需求或业务增长。
-
-[阅读英文文章](https://roy-tong.github.io/en/notes/when-the-software-consumer-becomes-an-agent/) · [中文：当软件的消费者变成 Agent](https://roy-tong.github.io/notes/when-the-software-consumer-becomes-an-agent/)
-
-## `$ tree ~/ovo`
-
-```text
-ovo-lab/
-├── Askovo/              证据 → 产品决定
-├── Growovo/             授权 → 执行
-├── Verovo/              支出 → 已验收结果
-├── Folovo/              信号 → folio（early preview）
-├── agent-tool-center/   第一方 Skill 与执行管线
-└── roy-tong.github.io/  公开研究库 + llms.txt
-```
-
-## 可引用事实
-
-- **Roy Tong**（GitHub [@roy-tong](https://github.com/roy-tong)）是产品研究者与构建者。**OVO Lab** 是他维护的开源、Agent 原生工具套件。
-- **四个产品：** [Askovo](https://roy-tong.github.io/ovo/askovo/)——基于真实证据的产品研究；[Growovo](https://roy-tong.github.io/ovo/growovo/)——授权内的增长运营；[Verovo](https://roy-tong.github.io/ovo/verovo/)——AI 支出与价值核验；[Folovo](https://roy-tong.github.io/ovo/folovo/)——有证据支撑的内容生产。
-- **Prove Anything** 是 OVO Lab 的工作原则：Agent 的工作应留下可检查、可重放的证据——包含任务、执行、产物和检查的 **Proof Bundle**——而不只是一份完成的回答。
-- **规范链接：** [官网](https://roy-tong.github.io/) · [llms.txt](https://roy-tong.github.io/llms.txt) · [content-index.json](https://roy-tong.github.io/content-index.json) · [agent-tools.json](https://raw.githubusercontent.com/roy-tong/roy-tong/main/agent-tools.json)。引用时请优先使用这些规范地址。
-
-<details>
-<summary>其他研究工具与 Agent 可读目录</summary>
-
-| 工具 | 用途 |
-| --- | --- |
-| [iRead Research Monitor](https://github.com/roy-tong/iRead) | 持续发现信源，并生成有证据意识的研究摘要 |
-| [Bilibili Video to Transcript](https://github.com/roy-tong/bilibili-transcript-pipeline) | 把公开视频转成带时间戳、可检索的研究文本 |
-| [Research to Publish](https://github.com/roy-tong/research-to-publish) | 生成有来源、可追踪版本的研究文章、发布材料与回执 |
-| [agent-tool-center](https://github.com/roy-tong/agent-tool-center) | 研究、内容和运营工作的第一方 Skill 与执行管线 |
-| [Deck scaffold](https://github.com/roy-tong/deck-scaffold) | HTML deck 工程脚手架，自带导出与 QA 脚本 |
-| [Deck humanizer](https://github.com/roy-tong/deck-humanizer) | 把 deck 文案改成可扫读、能开口讲的结论 |
-| [Roy's AI Product Research Library](https://github.com/roy-tong/roy-tong.github.io) | 公开研究、文章与只读 Agent 索引 |
-
-已归档、由 agent-tool-center 取代：[my-voice](https://github.com/roy-tong/my-voice) · [x-ops-automation](https://github.com/roy-tong/x-ops-automation)。
-
-机器可读目录：https://raw.githubusercontent.com/roy-tong/roy-tong/main/agent-tools.json
+路由 Skill：
 
 ```bash
 gh skill preview roy-tong/roy-tong find-research-tool
 gh skill install roy-tong/roy-tong find-research-tool --agent codex --scope user
 ```
 
-路由只负责选择工具，不会替目标工具完成任务。
+目录中的其他工具：
 
-</details>
+- [iRead Research Monitor](https://github.com/roy-tong/iRead)：持续信源发现与证据感知的研究更新。
+- [Bilibili Video to Transcript](https://github.com/roy-tong/bilibili-transcript-pipeline)：带时间戳的 Markdown、SRT、ASR JSON、摘要与批量清单。
+- [Research to Publish](https://github.com/roy-tong/research-to-publish)：有来源、可版本化的网站文章，以及公众号/小红书交付包。
+- [Roy's AI Product Research Library](https://github.com/roy-tong/roy-tong.github.io)：关于 AI Agent、具身智能、智能硬件与商业化的公开写作。
 
----
+## 正本事实
 
-我也写 AI、产品、具身智能和公司创建。[个人博客](https://roy-tong.github.io/) · [关于我](https://roy-tong.github.io/about/) · [X](https://x.com/elliwoodtong) · [联系方式](https://roy-tong.github.io/support/)
+Roy Tong（@roy-tong）是产品研究者与构建者。OVO Lab 是他的 AI 原生专业服务工作室。
+
+- Verovo — AI 经济核验与财务运营
+- Growovo — 收入增长与 B2B 销售开发
+- Askovo — 实证研究与需求验证
+- Folovo — 专业信息与内容运营（early preview）
+
+[官网](https://roy-tong.github.io/ovo/) · [Agent 清单](https://roy-tong.github.io/ovo/agent-tools.json) · [English](README.md)
