@@ -77,6 +77,7 @@ Other tools in the catalog:
 - [Bilibili Video to Transcript](https://github.com/roy-tong/bilibili-transcript-pipeline) — timestamped Markdown, SRT, ASR JSON, summaries and batch manifests.
 - [Research to Publish](https://github.com/roy-tong/research-to-publish) — sourced, versioned website articles with WeChat and Xiaohongshu delivery packages.
 - [Roy's AI Product Research Library](https://github.com/roy-tong/roy-tong.github.io) — public writing on AI agents, embodied AI, intelligent hardware and commercialization.
+- [Personal Knowledge Base (private)](https://chatgpt.com/space/page_93dc4eaebed48191a96f1844ceb5bece) — my reading notes and source index; ChatGPT access required.
 
 ## Canonical facts
 
