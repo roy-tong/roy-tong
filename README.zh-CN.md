@@ -77,6 +77,7 @@ gh skill install roy-tong/roy-tong find-research-tool --agent codex --scope user
 - [Bilibili Video to Transcript](https://github.com/roy-tong/bilibili-transcript-pipeline)：带时间戳的 Markdown、SRT、ASR JSON、摘要与批量清单。
 - [Research to Publish](https://github.com/roy-tong/research-to-publish)：有来源、可版本化的网站文章，以及公众号/小红书交付包。
 - [Roy's AI Product Research Library](https://github.com/roy-tong/roy-tong.github.io)：关于 AI Agent、具身智能、智能硬件与商业化的公开写作。
+- [个人知识库（私有）](https://chatgpt.com/space/page_93dc4eaebed48191a96f1844ceb5bece)：我的阅读笔记与来源索引，仅限有权访问的 ChatGPT 账号。
 
 ## 正本事实
 
