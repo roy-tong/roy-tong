@@ -12,16 +12,16 @@
   <a href="https://roy-tong.github.io/ovo/llms.txt"><img alt="Agent manifest" src="https://img.shields.io/badge/Agent-llms.txt-0c0e0d?style=flat-square&labelColor=0c0e0d&color=89918b"></a>
 </p>
 
-我是 **Roy Tong**，创业者与独立研究者。从金融风控数据、AI 视频创作一路做到影像硬件，现在通过 **[OVO Lab](https://roy-tong.github.io/ovo/)** 同时做两件事：给自治 Agent 补上中立的经济度量底座，以及打磨几款靠一手证据和可核验交付吃饭的开源产品。
+你好，我是 **Roy Tong**。过去十年在金融风控数据、AI 视频和影像硬件里折腾过不少产品，也自己创过业、踩过坑。现在主要在做 **[OVO Lab](https://roy-tong.github.io/ovo/)**——一边琢磨 AI 时代「花了多少钱、到底值不值」这套新账该怎么算，一边写能直接上手的开源工具。
 
-GitHub 是 OVO Lab 两条支柱——**OVO Lab Research（研究与学术）**与 **OVO Lab Ventures（产品与商业）**——的公共代码、审计证据与复现档案。
+GitHub 上放着 **OVO Lab Research** 和 **OVO Lab Ventures** 背后的全部代码、bug 复现和可运行样例。
 
-**公开实证与负结果台账：**
-- **110+ 个 AI 计费工具源码审计** → 35 个确认命中的工具踩进五类解析错误（单是重复消息行就会高估 2×–5×），沉淀 45+ 可复现 bug 与十余个上游合并 PR — [读完整实录](https://roy-tong.github.io/notes/one-message-three-charges/)
-- **109,429 条两年社区评论** → 把一个智能硬件项目的研发顺序从「先做专用硬件」改道为「先验证软件与导出」 — [读完整案例](https://roy-tong.github.io/notes/askovo-from-information-to-product-decisions/)
-- **73 条推文、0 新增 Star 与六轮 325 条限流实验** → 公开一次失败发布夜如何暴露静默吞帖，逼出执行结果的第三态「未定」 — [读失败复盘](https://roy-tong.github.io/notes/six-rounds-325-posts/)
+**最近折腾的几件事：**
+- **为什么停掉旧的 AI 应用创业、去了一趟大疆、再回来做 OVO** — [看完整故事](https://roy-tong.github.io/notes/why-i-stopped-my-ai-app-to-build-ovo/)
+- **翻完 110 多个开源 AI 计费工具** → 抓出 35 个工具反复踩进的 5 类算重钱 bug（最高虚高 2–5 倍），十几个修复已合进上游 — [看拆解实录](https://roy-tong.github.io/notes/one-message-three-charges/)
+- **11 小时发了 73 条推文，换来 0 个新 Star** → 顺手抓出平台静默吞帖，把独立回读和「未定」态写进了 Growovo — [看翻车复盘](https://roy-tong.github.io/notes/growovo-why-growth-is-the-bottleneck/)
 
-[个人主页](https://roy-tong.github.io/) · [OVO Lab 官网](https://roy-tong.github.io/ovo/) · [OVO Lab Research](https://roy-tong.github.io/academic/) · [X @elliwoodtong](https://x.com/elliwoodtong) · [Discord](https://discord.gg/UqrM8MCXb)
+[个人博客](https://roy-tong.github.io/) · [OVO Lab 官网](https://roy-tong.github.io/ovo/) · [研究门户](https://roy-tong.github.io/academic/) · [X @elliwoodtong](https://x.com/elliwoodtong) · [Discord](https://discord.gg/UqrM8MCXb)
 
 ---
 

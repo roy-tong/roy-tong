@@ -12,16 +12,16 @@
   <a href="https://roy-tong.github.io/ovo/llms.txt"><img alt="Agent manifest" src="https://img.shields.io/badge/Agent-llms.txt-0c0e0d?style=flat-square&labelColor=0c0e0d&color=89918b"></a>
 </p>
 
-I am **Roy Tong**, an entrepreneur and independent researcher. After a decade shipping financial risk systems, AI video products, and imaging hardware, I run **[OVO Lab](https://roy-tong.github.io/ovo/en.html)** to work on two concrete problems: neutral economic measurement for autonomous AI agents, and open-source professional services backed by primary evidence rather than model hype.
+Hi, I'm **Roy Tong**. After ten years shipping financial data systems, AI video products, and imaging hardware, I run **[OVO Lab](https://roy-tong.github.io/ovo/en.html)** — half independent research on how AI agents spend and create value, half open-source tools for teams tired of guesswork.
 
-GitHub is the public engineering, audit, and reproducibility archive behind OVO Lab's two pillars — **OVO Lab Research** and **OVO Lab Ventures**.
+GitHub is where all the code, bug audits, and reproducible demos live behind **OVO Lab Research** and **OVO Lab Ventures**.
 
-**Recent public field records:**
-- **110+ AI cost trackers audited** → 35 confirmed tools hit 5 recurring parser bugs (2×–5× overcount on duplicate JSONL rows), 45+ reproducible bugs filed, 14+ upstream PRs merged — [Read the full audit](https://roy-tong.github.io/en/notes/five-token-accounting-bugs-110-trackers/)
-- **109,429 two-year community comments** → shifted a hardware project's build order to software & export first — [Read the case](https://roy-tong.github.io/ovo/en-cases.html#askovo-evidence)
-- **73 posts in 11 hours, 0 new stars** → public launch autopsy exposing silent platform drops and forcing an explicit `"undetermined"` execution state — [Inspect the autopsy](https://github.com/roy-tong/Growovo/blob/main/docs/launch-autopsy-20261105.md)
+**A few things I've been digging into lately:**
+- **Audited ~110 open-source AI cost trackers** → 35 of them overcount usage 2×–5× on duplicate JSONL rows; 45+ bugs filed and 14+ upstream fixes merged — [Read the writeup](https://roy-tong.github.io/en/notes/five-token-accounting-bugs-110-trackers/)
+- **109,429 two-year community comments** → shifted a hardware roadmap to validate software & export first — [Read the case](https://roy-tong.github.io/ovo/en-cases.html#askovo-evidence)
+- **73 posts in 11 hours, 0 new stars** → a public launch autopsy that caught silent platform drops and baked post-send readback into Growovo — [Read the autopsy](https://github.com/roy-tong/Growovo/blob/main/docs/launch-autopsy-20261105.md)
 
-[Personal Site](https://roy-tong.github.io/en/) · [OVO Lab](https://roy-tong.github.io/ovo/en.html) · [OVO Lab Research](https://roy-tong.github.io/en/academic/) · [X @elliwoodtong](https://x.com/elliwoodtong) · [Discord](https://discord.gg/UqrM8MCXb)
+[Blog & Notes](https://roy-tong.github.io/en/) · [OVO Lab](https://roy-tong.github.io/ovo/en.html) · [Research](https://roy-tong.github.io/en/academic/) · [X @elliwoodtong](https://x.com/elliwoodtong) · [Discord](https://discord.gg/UqrM8MCXb)
 
 ---
 
