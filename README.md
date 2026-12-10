@@ -24,10 +24,10 @@ GitHub is the public engineering and reproducibility archive behind OVO Lab's tw
 
 **[OVO Lab Research](https://roy-tong.github.io/en/academic/)** establishes neutral, reproducible economic measurement, billing-audit benchmarks, and governance foundations for autonomous AI agents.
 
-- **Agent Economics (Flagship `v7.8`, frozen working paper):** Endogenous tool utilization, Partial NEV, and the dual-risk optimal measurement frontier across 12,414 runs and 16 primary model endpoints (`11/11` zero-shared-code checks pass; live enterprise `Basis C = NA`; not yet peer-reviewed).
-- **AMSBench-R (`v2.0`, working draft):** Evidence-conditioned auditing of AI agent tool bills across 216 graded views and 24 same-signature opposite-verdict pairs.
-- **Agent Governance & Runtime (`Study O1-Org` / Write-Mutation Barrier):** Measurement–enforcement complementarity in enterprise procurement and streaming state-to-billing verification.
-- **Read more:** [Research Portal](https://roy-tong.github.io/en/academic/) · [2027–2028 Agenda Brief](https://roy-tong.github.io/papers/agent-economics-research-agenda-2027/) · [Open Measurement Standard](https://roy-tong.github.io/notes/agent-usage-measurement-standard/)
+- **Agent Economics (Working Paper, pre-submission):** Endogenous tool utilization, task-level economic valuation, and risk-aware measurement frontiers across multi-tool agent workflows (full manuscript and locked replication archive released upon preprint posting; not yet peer-reviewed).
+- **AMSBench-R (Open Benchmark in preparation):** Evidence-conditioned auditing of AI agent tool bills separating contract permissibility, independent transaction verification, and amount uniqueness.
+- **Agent Governance & Runtime Verification (`Study O1-Org`):** Measurement–enforcement complementarity in enterprise procurement and streaming state-to-billing verification.
+- **Read more:** [Research Portal](https://roy-tong.github.io/en/academic/) · [Research Agenda Brief](https://roy-tong.github.io/papers/agent-economics-research-agenda-2027/) · [Open Measurement Standard](https://roy-tong.github.io/notes/agent-usage-measurement-standard/)
 
 **Research–Product Independence:** Verovo implements buyer-side measurement standards in code, but all OVO Lab Research definitions, benchmarks, and audit predicates stand independently of Verovo. Zero commercial sponsorship; benchmarks are never presented as realized commercial ROI.
 

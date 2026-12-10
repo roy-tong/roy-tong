@@ -24,10 +24,10 @@ GitHub 是 OVO Lab 两条互补支柱——**OVO Lab Research（研究与学术�
 
 **[OVO Lab Research](https://roy-tong.github.io/academic/)** 为自治 AI Agent 生态建立中立、可复现的经济度量框架、账单审计基准与组织治理理论。
 
-- **Agent Economics（旗舰工作论文 `v7.8` 已冻结）：** 基于 16 个主模型端点、12,414 次精确去重执行，构建内生工具调用、Partial NEV 与双风险最优测量前沿（`11/11` 零共享代码复算通过；真实企业财务 `Basis C = NA`；尚未同行评审）。
-- **AMSBench-R（`v2.0` 研究稿）：** 证据条件下的 AI Agent 工具账单审计基准，包含 216 个证据递进视图与 24 组同签名反结论配对。
-- **Agent 治理与运行时系统（`Study O1-Org` / Write-Mutation Barrier）：** 证明采购中的测量–执行互补性，并在乱序/重复事件下绑定调用、状态提交与账单行。
-- **更多研究资料：** [研究门户](https://roy-tong.github.io/academic/) · [2027–2028 英文研究纲领](https://roy-tong.github.io/papers/agent-economics-research-agenda-2027/) · [开放度量标准](https://roy-tong.github.io/notes/agent-usage-measurement-standard/)
+- **Agent Economics（工作论文，投稿准备中）：** 研究多工具 Agent 工作流中的内生工具调用、任务级净经济估值与风险感知测量投入前沿（完整手稿与锁定复现包将于预印本上线后公开；尚未同行评审）。
+- **AMSBench-R（开放基准筹备中）：** 证据条件下的 AI Agent 工具账单审计基准，区分合同允许性、独立交易核验与金额唯一性。
+- **Agent 治理与运行时核验（`Study O1-Org`）：** 研究企业采购中的测量–执行互补性，以及乱序/重试条件下的流式状态与账单核验。
+- **更多研究资料：** [研究门户](https://roy-tong.github.io/academic/) · [英文研究纲领简报](https://roy-tong.github.io/papers/agent-economics-research-agenda-2027/) · [开放度量标准](https://roy-tong.github.io/notes/agent-usage-measurement-standard/)
 
 **研究与产品独立边界：** Verovo 是买方度量标准的工程实现，但 OVO Lab Research 的全部标准、基准与核验谓词均独立于 Verovo 成立。零厂商商业赞助；合成基准不冒充真实商业 ROI。
 
