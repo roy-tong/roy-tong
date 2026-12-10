@@ -12,9 +12,14 @@
   <a href="https://roy-tong.github.io/ovo/llms.txt"><img alt="Agent manifest" src="https://img.shields.io/badge/Agent-llms.txt-0c0e0d?style=flat-square&labelColor=0c0e0d&color=89918b"></a>
 </p>
 
-I am **Roy Tong**, an entrepreneur and independent researcher. I study how AI transforms work, professional capabilities, and business organizations — and build systems to turn those ideas into reality through **[OVO Lab](https://roy-tong.github.io/ovo/en.html)**.
+I am **Roy Tong**, an entrepreneur and independent researcher. After a decade shipping financial risk systems, AI video products, and imaging hardware, I run **[OVO Lab](https://roy-tong.github.io/ovo/en.html)** to work on two concrete problems: neutral economic measurement for autonomous AI agents, and open-source professional services backed by primary evidence rather than model hype.
 
-GitHub is the public engineering and reproducibility archive behind OVO Lab's two complementary pillars: **OVO Lab Research** and **OVO Lab Ventures**.
+GitHub is the public engineering, audit, and reproducibility archive behind OVO Lab's two pillars — **OVO Lab Research** and **OVO Lab Ventures**.
+
+**Recent public field records:**
+- **110+ AI cost trackers audited** → 35 confirmed tools hit 5 recurring parser bugs (2×–5× overcount on duplicate JSONL rows), 45+ reproducible bugs filed, 14+ upstream PRs merged — [Read the full audit](https://roy-tong.github.io/en/notes/five-token-accounting-bugs-110-trackers/)
+- **109,429 two-year community comments** → shifted a hardware project's build order to software & export first — [Read the case](https://roy-tong.github.io/ovo/en-cases.html#askovo-evidence)
+- **73 posts in 11 hours, 0 new stars** → public launch autopsy exposing silent platform drops and forcing an explicit `"undetermined"` execution state — [Inspect the autopsy](https://github.com/roy-tong/Growovo/blob/main/docs/launch-autopsy-20261105.md)
 
 [Personal Site](https://roy-tong.github.io/en/) · [OVO Lab](https://roy-tong.github.io/ovo/en.html) · [OVO Lab Research](https://roy-tong.github.io/en/academic/) · [X @elliwoodtong](https://x.com/elliwoodtong) · [Discord](https://discord.gg/UqrM8MCXb)
 
