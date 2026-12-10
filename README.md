@@ -1,66 +1,75 @@
-# Roy Tong · OVO Lab
+# Roy Tong — Founder of OVO Lab
 
 <p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="assets/banner-terminal.svg" alt="OVO Lab — AI-Native Professional Services" width="100%"></p>
+<p align="center"><img src="assets/banner-terminal.svg" alt="Roy Tong — Founder of OVO Lab: Research. Build. Prove." width="100%"></p>
 
 <p align="center">
-  <a href="https://pypi.org/project/askovo/"><img alt="PyPI askovo" src="https://img.shields.io/badge/pypi-askovo-0b1210?style=flat-square&labelColor=0b1210&color=8ef0b8"></a>
-  <a href="https://pypi.org/project/growovo/"><img alt="PyPI growovo" src="https://img.shields.io/badge/pypi-growovo-0b1210?style=flat-square&labelColor=0b1210&color=8ef0b8"></a>
-  <a href="https://pypi.org/project/verovo/"><img alt="PyPI verovo" src="https://img.shields.io/badge/pypi-verovo-0b1210?style=flat-square&labelColor=0b1210&color=8ef0b8"></a>
-  <a href="https://github.com/roy-tong?tab=repositories"><img alt="Open source" src="https://img.shields.io/badge/open%20source-4%20directions-0b1210?style=flat-square&labelColor=0b1210&color=ffc85a"></a>
-  <a href="https://roy-tong.github.io/ovo/llms.txt"><img alt="Agent manifest" src="https://img.shields.io/badge/agent-manifest-0b1210?style=flat-square&labelColor=0b1210&color=79a88d"></a>
+  <a href="https://roy-tong.github.io/en/"><img alt="Roy Tong" src="https://img.shields.io/badge/Roy%20Tong-Personal%20Site-0c0e0d?style=flat-square&labelColor=0c0e0d&color=e8e9e2"></a>
+  <a href="https://roy-tong.github.io/ovo/en.html"><img alt="OVO Lab" src="https://img.shields.io/badge/OVO%20Lab-Research%20%C2%B7%20Build%20%C2%B7%20Prove-0c0e0d?style=flat-square&labelColor=0c0e0d&color=c5ed70"></a>
+  <a href="https://roy-tong.github.io/en/academic/"><img alt="OVO Lab Research" src="https://img.shields.io/badge/Research-Agent%20Economics-0c0e0d?style=flat-square&labelColor=0c0e0d&color=c5ed70"></a>
+  <a href="https://roy-tong.github.io/ovo/verify/en.html"><img alt="WASM Verifier" src="https://img.shields.io/badge/Verifier-Browser%20WASM-0c0e0d?style=flat-square&labelColor=0c0e0d&color=ef714b"></a>
+  <a href="https://roy-tong.github.io/ovo/llms.txt"><img alt="Agent manifest" src="https://img.shields.io/badge/Agent-llms.txt-0c0e0d?style=flat-square&labelColor=0c0e0d&color=89918b"></a>
 </p>
 
-**OVO Lab — AI-Native Professional Services.**  
-**Beyond Assistance. Deliver Outcomes.**
+I am **Roy Tong**, an entrepreneur and independent researcher. I study how AI transforms work, professional capabilities, and business organizations — and build systems to turn those ideas into reality through **[OVO Lab](https://roy-tong.github.io/ovo/en.html)**.
 
-I build OVO Lab, an AI-native professional services studio. We take on professional work that still needs real data, channel authorization, independent verification or long-running operations — not another agent tool.
+GitHub is the public engineering and reproducibility archive behind OVO Lab's two complementary pillars: **OVO Lab Research** and **OVO Lab Ventures**.
 
-[Website](https://roy-tong.github.io/ovo/) · [Cases](https://roy-tong.github.io/ovo/cases.html) · [llms.txt](https://roy-tong.github.io/ovo/llms.txt) · [X @elliwoodtong](https://x.com/elliwoodtong) · [Discord](https://discord.gg/UqrM8MCXb)
+[Personal Site](https://roy-tong.github.io/en/) · [OVO Lab](https://roy-tong.github.io/ovo/en.html) · [OVO Lab Research](https://roy-tong.github.io/en/academic/) · [X @elliwoodtong](https://x.com/elliwoodtong) · [Discord](https://discord.gg/UqrM8MCXb)
 
-## What we take on
+---
 
-We choose work that benefits from stronger models and general agents, yet cannot be delivered reliably, continuously and economically by general intelligence alone. Four conditions: **AI leverage**, **structural differentiation**, **full ownership**, **compounding economics**.
+## 01 · OVO Lab Research
 
-| Direction | What we deliver | Current stage |
-| --- | --- | --- |
-| **[Verovo](https://github.com/roy-tong/verovo)** | AI economics & financial verification: audit AI spend back to actual tasks, one supplier and one billing period at a time | First commercial validation |
-| **[Growovo](https://github.com/roy-tong/Growovo)** | Revenue growth & B2B sales development: qualified opportunities or attended meetings, not send volume | Challenge experiment |
-| **[Askovo](https://github.com/roy-tong/askovo)** | Empirical research & demand validation: primary evidence, counterevidence and a reviewable product decision | Focused research |
-| **[Folovo](https://github.com/roy-tong/Folovo)** | Professional information & content operations: evidence-backed topics, outlines and platform drafts | Early preview; not delegable yet |
+**[OVO Lab Research](https://roy-tong.github.io/en/academic/)** establishes neutral, reproducible economic measurement, billing-audit benchmarks, and governance foundations for autonomous AI agents.
 
-Each direction works independently and is open source. The shared layer is `ovo-lab`: task contracts, execution traces, evidence ledgers and acceptance.
+- **Agent Economics (Flagship `v7.8`, frozen working paper):** Endogenous tool utilization, Partial NEV, and the dual-risk optimal measurement frontier across 12,414 runs and 16 primary model endpoints (`11/11` zero-shared-code checks pass; live enterprise `Basis C = NA`; not yet peer-reviewed).
+- **AMSBench-R (`v2.0`, working draft):** Evidence-conditioned auditing of AI agent tool bills across 216 graded views and 24 same-signature opposite-verdict pairs.
+- **Agent Governance & Runtime (`Study O1-Org` / Write-Mutation Barrier):** Measurement–enforcement complementarity in enterprise procurement and streaming state-to-billing verification.
+- **Read more:** [Research Portal](https://roy-tong.github.io/en/academic/) · [2027–2028 Agenda Brief](https://roy-tong.github.io/papers/agent-economics-research-agenda-2027/) · [Open Measurement Standard](https://roy-tong.github.io/notes/agent-usage-measurement-standard/)
 
-## What we do not build
+**Research–Product Independence:** Verovo implements buyer-side measurement standards in code, but all OVO Lab Research definitions, benchmarks, and audit predicates stand independently of Verovo. Zero commercial sponsorship; benchmarks are never presented as realized commercial ROI.
 
-General coding agents, standalone general QA, general browser automation, prompt/workflow generation, general deep research, general writing/translation/design, general SQL and data analysis, general virtual assistants, full executive roles, licensed practice and statutory signatures, traditional physical labor.
+---
 
-QA remains an internal quality capability. We do not rebuild an agent for every occupation; we build the professional assets that still matter beyond the model.
+## 02 · OVO Lab Ventures
 
-## Evidence boundary
+**[OVO Lab Ventures](https://roy-tong.github.io/ovo/en.html#products)** builds **AI-Native Professional Services** (*Beyond Assistance. Deliver Outcomes.*) and incubated product systems, choosing work that still requires primary data, channel authorization, independent verification, or long-running operating state as foundation models strengthen.
 
-Public examples are synthetic or public-redacted unless stated otherwise. They verify local execution and evidence handling, not customer adoption, market demand or business growth. A platform action is not a business outcome; a vendor export is not independent buyer evidence; potential savings are not realized savings.
+| Category | Project | Role | Current stage |
+| --- | --- | --- | --- |
+| Professional Services | **[Verovo](https://github.com/roy-tong/verovo)** | AI economics & financial verification: audit AI spend back to actual tasks, one supplier and one billing period at a time | First commercial validation |
+| Professional Services | **[Growovo](https://github.com/roy-tong/Growovo)** | Revenue growth & B2B sales development: qualified opportunities or attended meetings, not send volume | Challenge experiment |
+| Professional Services | **[Askovo](https://github.com/roy-tong/askovo)** | Empirical research & demand validation: primary evidence, counterevidence, and a reviewable product decision | Focused research |
+| Content & Creative | **[Folovo](https://github.com/roy-tong/Folovo)** | Professional information & content operations: evidence-backed topics, outlines, drafts, and static HTML decks | Early preview (not delegable yet) |
+| Incubation | **[Vidovo](https://github.com/roy-tong/Vidovo)** | Spatial cinematography & panoramic editing runtime (`Understand → Plan → Render` via UEP) | Engineering candidate (external gates open) |
 
-## Start with one real task
+---
+
+## 03 · Open Source & Engineering
+
+All OVO Lab products share open contracts, local-first runtimes, and independent verification so every agent claim can be replayed:
+
+- **[ovo-lab](https://github.com/roy-tong/ovo-lab)** — Shared acceptance contracts, execution traces, evidence ledgers, five-state Proof Bundle validation, and Python/Rust/WASM verifier parity ([Browser WASM Verifier](https://roy-tong.github.io/ovo/verify/en.html)).
+- **Three open surfaces:** Local-first CLI (`pipx`), MCP Servers, and native Agent Skills.
 
 ```bash
 # Verovo — audit one supplier billing period
-pipx install verovo
-verovo review --sample
+pipx install verovo && verovo review --sample
 
 # Growovo — run a small authorized acquisition batch
-pipx install growovo
-mkt demo
+pipx install growovo && mkt demo
 
 # Askovo — validate one product decision
-pipx install askovo
-askovo demo
+pipx install askovo && askovo demo
 ```
 
-Folovo is in early preview. See the [product page](https://roy-tong.github.io/ovo/folovo/) before delegating content work.
+**Evidence boundary:** Public examples are synthetic or public-redacted unless stated otherwise. They verify local execution and evidence handling, not customer adoption, market demand, or realized financial savings.
 
-## Catalog and other tools
+---
+
+## Selected Repositories & Agent Catalog
 
 Canonical catalog: <https://raw.githubusercontent.com/roy-tong/roy-tong/main/agent-tools.json>
 
@@ -71,21 +80,20 @@ gh skill preview roy-tong/roy-tong find-research-tool
 gh skill install roy-tong/roy-tong find-research-tool --agent codex --scope user
 ```
 
-Other tools in the catalog:
+Other public engineering & research repositories:
 
-- [iRead Research Monitor](https://github.com/roy-tong/iRead) — continuous source discovery and evidence-aware research updates.
-- [Bilibili Video to Transcript](https://github.com/roy-tong/bilibili-transcript-pipeline) — timestamped Markdown, SRT, ASR JSON, summaries and batch manifests.
-- [Research to Publish](https://github.com/roy-tong/research-to-publish) — sourced, versioned website articles with WeChat and Xiaohongshu delivery packages.
-- [Roy's AI Product Research Library](https://github.com/roy-tong/roy-tong.github.io) — public writing on AI agents, embodied AI, intelligent hardware and commercialization.
-- [Personal Knowledge Base (private)](https://chatgpt.com/space/page_93dc4eaebed48191a96f1844ceb5bece) — my reading notes and source index; ChatGPT access required.
+- [Roy's AI Product Research Library](https://github.com/roy-tong/roy-tong.github.io) — Personal site (`roy-tong.github.io`), OVO Lab Research (`/academic/`), public writing, and read-only `llms.txt` archive.
+- [agent-tool-center](https://github.com/roy-tong/agent-tool-center) — First-party skills and pipelines across research, content, materials, and operations.
+- [iRead Research Monitor](https://github.com/roy-tong/iRead) — Continuous source discovery and evidence-aware research updates.
+- [Bilibili Video to Transcript](https://github.com/roy-tong/bilibili-transcript-pipeline) — Timestamped Markdown, SRT, ASR JSON, summaries, and batch manifests.
+- [Research to Publish](https://github.com/roy-tong/research-to-publish) — Sourced, versioned website articles with publishing packages and receipts.
+- [Personal Knowledge Base (private)](https://chatgpt.com/space/page_93dc4eaebed48191a96f1844ceb5bece) — Reading notes and source index (restricted access).
 
-## Canonical facts
+---
 
-Roy Tong (@roy-tong) is a product researcher and builder. OVO Lab is his AI-native professional services studio.
+## Canonical Facts & Contact
 
-- Verovo — AI economics and financial verification
-- Growovo — revenue growth and B2B sales development
-- Askovo — empirical research and demand validation
-- Folovo — professional information and content operations (early preview)
-
-[Website](https://roy-tong.github.io/ovo/) · [Agent manifest](https://roy-tong.github.io/ovo/agent-tools.json) · [中文](README.zh-CN.md)
+- **Roy Tong** (`@roy-tong`) — Entrepreneur & Independent Researcher; Founder of **OVO Lab**.
+- **Personal Website:** [roy-tong.github.io](https://roy-tong.github.io/en/) · **About:** [/en/about/](https://roy-tong.github.io/en/about/) · **Contact:** [/en/support/](https://roy-tong.github.io/en/support/)
+- **OVO Lab:** [roy-tong.github.io/ovo/](https://roy-tong.github.io/ovo/en.html) · **OVO Lab Research:** [roy-tong.github.io/en/academic/](https://roy-tong.github.io/en/academic/) · **Agent Manifest:** [agent-tools.json](https://roy-tong.github.io/ovo/agent-tools.json)
+- **Community:** [X @elliwoodtong](https://x.com/elliwoodtong) · [OVO Lab Discord](https://discord.gg/UqrM8MCXb) · [简体中文](README.zh-CN.md)
