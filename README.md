@@ -40,34 +40,38 @@ GitHub is where all the code, bug audits, and reproducible demos live behind **O
 
 ## 02 · OVO Lab Ventures
 
-**[OVO Lab Ventures](https://roy-tong.github.io/ovo/en.html#products)** builds **AI-Native Professional Services** (*Beyond Assistance. Deliver Outcomes.*) and incubated product systems, choosing work that still requires primary data, channel authorization, independent verification, or long-running operating state as foundation models strengthen.
+**[OVO Lab Ventures](https://roy-tong.github.io/ovo/en.html#products)** builds **AI-Native Professional Services** (*Beyond Assistance. Deliver Outcomes.*), focused into **three core commercial mainlines and one independent creator side-track**:
 
-| Category | Project | Role | Current stage |
+| Track | Project | Role & Deliverable | Current status |
 | --- | --- | --- | --- |
-| Professional Services | **[Verovo](https://github.com/roy-tong/verovo)** | AI economics & financial verification: audit AI spend back to actual tasks, one supplier and one billing period at a time | First commercial validation |
-| Professional Services | **[Growovo](https://github.com/roy-tong/Growovo)** | Revenue growth & B2B sales development: qualified opportunities or attended meetings, not send volume | Challenge experiment |
-| Professional Services | **[Askovo](https://github.com/roy-tong/askovo)** | Empirical research & demand validation: primary evidence, counterevidence, and a reviewable product decision | Focused research |
-| Content & Creative | **[Folovo](https://github.com/roy-tong/Folovo)** | Professional information & content operations: evidence-backed topics, outlines, drafts, and static HTML decks | Early preview (not delegable yet) |
-| Incubation | **[Vidovo](https://github.com/roy-tong/Vidovo)** | Spatial cinematography & panoramic editing runtime (`Understand → Plan → Render` via UEP) | Engineering candidate (external gates open) |
+| Core Mainline 1 | **[Verovo](https://github.com/roy-tong/verovo)** | AI bill & Proof Bundle verification (`466★`): audit charges, verify task delivery (`CPAO`), and select tools & sources with zero pay-to-rank (`route-bench` / `content-audit`) | Open-source flagship (`v2.1.2`) |
+| Core Mainline 2 | **[Adovo](https://github.com/roy-tong/Adovo)** | Full-channel commercial growth engine: 11-channel paid acquisition (`PACE`), organic social & B2B outreach (merged from Growovo), creative/lander compliance, and 3-tier net-profit attribution | Engineering preview (`v2.1.5`) |
+| Core Mainline 3 | **[Resovo](https://github.com/roy-tong/Resovo)** | Empirical & scientific research workbench: 24-source primary market/user research & seven-node pain graph (merged from Askovo), 7-primitive deterministic research continuity kernel, signal briefs & HTML decks | Engineering preview (`v1.3.6`) |
+| Creator Track | **[Vidovo](https://github.com/roy-tong/Vidovo)** | Independent open-source spatial cinematography & panoramic editing runtime (`Understand → Plan → Render` with built-in UEP engine for CapCut, Premiere Pro, DaVinci Resolve + MP4) | Open-source preview (`v1.25.6`) |
+
+> **2026-12-27 Portfolio Consolidation:** **[Askovo](https://github.com/roy-tong/askovo)** (primary demand validation) is now integrated into **Resovo**; **[Growovo](https://github.com/roy-tong/Growovo)** (organic social, community & B2B outreach) is now integrated into **Adovo**; **[Folovo](https://github.com/roy-tong/Folovo)** splits marketing creative/lander checks into **Adovo** and research essays/HTML decks into **Resovo**. Standalone CLI packages (`askovo`, `growovo`, `folovo`) remain available as compatibility aliases.
 
 ---
 
 ## 03 · Open Source & Engineering
 
-All OVO Lab products share open contracts, local-first runtimes, and independent verification so every agent claim can be replayed:
+All OVO Lab systems share open contracts, local-first runtimes, and deterministic Rust/WASM verification so every agent claim can be replayed offline:
 
-- **[ovo-lab](https://github.com/roy-tong/ovo-lab)** — Shared acceptance contracts, execution traces, evidence ledgers, five-state Proof Bundle validation, and Python/Rust/WASM verifier parity ([Browser WASM Verifier](https://roy-tong.github.io/ovo/verify/en.html)).
-- **Three open surfaces:** Local-first CLI (`pipx`), MCP Servers, and native Agent Skills.
+- **Proof Bundle & Browser WASM Verifier** — Five-state `ovo.proof/1` delivery verification surfaced through **Verovo** ([Browser WASM Verifier](https://roy-tong.github.io/ovo/verify/en.html)), backed by the internal shared contracts & native Rust workspace (`roy-tong/ovo-lab`).
+- **Three open surfaces:** Local-first CLI, MCP Servers, and native Agent Skills.
 
 ```bash
-# Verovo — audit one supplier billing period
+# Verovo — audit AI spend, Proof Bundles & zero-kickback tool selection
 pipx install verovo && verovo review --sample
 
-# Growovo — run a small authorized acquisition batch
-pipx install growovo && mkt demo
+# Adovo — full-channel growth pilot (11 paid channels + organic outreach)
+pip install "git+https://github.com/roy-tong/Adovo.git@v2.1.5" && adovo pilot demo
 
-# Askovo — validate one product decision
-pipx install askovo && askovo demo
+# Resovo — unified market & scientific research workbench
+pip install "git+https://github.com/roy-tong/Resovo.git@v1.3.6" && resovo --version
+
+# Vidovo — spatial cinematography & panoramic video editing (Creator Track)
+pipx install vidovo && vidovo --version
 ```
 
 **Evidence boundary:** Public examples are synthetic or public-redacted unless stated otherwise. They verify local execution and evidence handling, not customer adoption, market demand, or realized financial savings.

@@ -40,34 +40,38 @@ GitHub 上放着 **OVO Lab Research** 和 **OVO Lab Ventures** 背后的全部�
 
 ## 02 · OVO Lab Ventures（产品与商业）
 
-**[OVO Lab Ventures](https://roy-tong.github.io/ovo/#products)** 构建 **AI 原生专业服务**（*不止于辅助，交付业务结果。*）与孵化产品，只选择模型越强、仍然需要一手数据、渠道授权、独立核验或长期经营状态的专业工作。
+**[OVO Lab Ventures](https://roy-tong.github.io/ovo/#products)** 构建 **AI 原生专业服务**（*不止于辅助，交付业务结果。*），现已收敛为 **「3 核心主线 + 1 独立创作者支线」**：
 
-| 业务类别 | 项目 | 角色与交付 | 当前阶段 |
+| 业务轨道 | 项目 | 角色与交付 | 当前状态 |
 | --- | --- | --- | --- |
-| 专业服务 | **[Verovo](https://github.com/roy-tong/verovo)** | AI 经济核验与财务运营：把 AI 支出核到实际任务，一次一个供应商、一个账期 | 首发验证 |
-| 专业服务 | **[Growovo](https://github.com/roy-tong/Growovo)** | 收入增长与 B2B 销售开发：交付合格商机或实际到会，不以发送量计成功 | 挑战实验 |
-| 专业服务 | **[Askovo](https://github.com/roy-tong/askovo)** | 实证研究与需求验证：一手证据、反例与可复审的产品决定 | 专项研究 |
-| 内容与创意 | **[Folovo](https://github.com/roy-tong/Folovo)** | 专业信息与内容运营：证据支撑的选题、大纲、成稿与静态 HTML Deck | Early preview（暂不可委托） |
-| 独立孵化 | **[Vidovo](https://github.com/roy-tong/Vidovo)** | 空间摄影与全景剪辑运行时（`Understand → Plan → Render`，确定性引擎 UEP） | 工程候选（外部验收门未闭） |
+| 核心主线 1 | **[Verovo](https://github.com/roy-tong/verovo)** | AI 经济核验与优选目录（`466★`）：核对 AI 与渠道账单、校验 `ovo.proof/1` 交付证明包（`CPAO`），零买榜费优选工具与信息源（`route-bench` / `content-audit`） | 开源旗舰（`v2.1.2`） |
+| 核心主线 2 | **[Adovo](https://github.com/roy-tong/Adovo)** | 全渠道商业增长引擎：国内外 11 渠道买量策略与水分审计（`PACE`）、有机社媒与 B2B 外联回读（并入原 Growovo）、广告脚本与商品页改稿单、三层净毛利归因 | 工程预览（`v2.1.5`） |
+| 核心主线 3 | **[Resovo](https://github.com/roy-tong/Resovo)** | 实证研究与知识工作台：24 源一手买手研究与七节点痛点主链（并入原 Askovo）、7 原语确定性科研防漂移内核、多源行业简报与静态 HTML Deck | 工程预览（`v1.3.6`） |
+| 创作者支线 | **[Vidovo](https://github.com/roy-tong/Vidovo)** | 独立面向全景玩家与视频剪辑师的开源空间摄影与智能剪辑运行时（`Understand → Plan → Render`，内置 UEP 时间线引擎，交付 MP4 与 CapCut / Premiere / Resolve 工程） | 开源预览（`v1.25.6`） |
+
+> **2026-12-27 产品线整合说明：** 原 **[Askovo](https://github.com/roy-tong/askovo)**（一手需求验证）并入 **Resovo**；原 **[Growovo](https://github.com/roy-tong/Growovo)**（有机社区、内容与 B2B 外联）并入 **Adovo**；原 **[Folovo](https://github.com/roy-tong/Folovo)** 营销素材与落地页能力并入 **Adovo**、深度研究与 HTML Deck 编译能力并入 **Resovo**。历史独立 CLI（`askovo`、`growovo`、`folovo`）保留向后兼容。
 
 ---
 
 ## 03 · 开源工程与复现基础设施
 
-OVO Lab 五款产品共享一套开源契约、本地优先运行时与独立核验工具，让每一次 Agent 声明都可重放、可检查：
+OVO Lab 各条主线共享开源契约、本地优先运行时与原生 Rust/WASM 确定性校验器，让每一次 Agent 声明都能离线重放：
 
-- **[ovo-lab](https://github.com/roy-tong/ovo-lab)** — 共享任务合同、执行轨迹、证据账本、五态 Proof Bundle 校验与 Python/Rust/WASM 独立核验器（[浏览器在线校验](https://roy-tong.github.io/ovo/verify/)）。
-- **三种开放形态：** 本地优先 CLI（`pipx`）、MCP Server 与原生 Agent Skill。
+- **Proof Bundle 与浏览器 WASM 离线核验** — 五态 `ovo.proof/1` 交付核验能力统一由 **Verovo** 对外提供（[浏览器在线校验](https://roy-tong.github.io/ovo/verify/)），底层共享契约与原生 Rust 运行时位于内部工作区 `roy-tong/ovo-lab`。
+- **三种开放形态：** 本地优先 CLI、MCP Server 与原生 Agent Skill。
 
 ```bash
-# Verovo — 核验一个供应商账期
+# Verovo — 核验供应商账单、交付证明包与工具优选
 pipx install verovo && verovo review --sample
 
-# Growovo — 执行一小批授权获客
-pipx install growovo && mkt demo
+# Adovo — 全渠道商业增长试点（11 买量渠道 + 有机外联）
+pip install "git+https://github.com/roy-tong/Adovo.git@v2.1.5" && adovo pilot demo
 
-# Askovo — 验证一项产品决定
-pipx install askovo && askovo demo
+# Resovo — 市场实证与学术研究统一工作台
+pip install "git+https://github.com/roy-tong/Resovo.git@v1.3.6" && resovo --version
+
+# Vidovo — 空间摄影与全景智能剪辑（独立创作者支线）
+pipx install vidovo && vidovo --version
 ```
 
 **证据边界：** 除特别说明外，公开示例均为合成或公开脱敏材料。它们验证本地执行与证据处理，不证明客户采用、市场需求或已实现财务节省。
