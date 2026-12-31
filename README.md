@@ -44,10 +44,10 @@ GitHub is where all the code, bug audits, and reproducible demos live behind **O
 
 | Track | Project | Role & Deliverable | Current status |
 | --- | --- | --- | --- |
-| Core Mainline 1 | **[Verovo](https://github.com/roy-tong/verovo)** | AI bill & Proof Bundle verification (`466★`): audit charges, verify task delivery (`CPAO`), and select tools & sources with zero pay-to-rank (`route-bench` / `content-audit`) | Open-source flagship (`v2.1.2`) |
-| Core Mainline 2 | **[Adovo](https://github.com/roy-tong/Adovo)** | Full-channel commercial growth engine: 11-channel paid acquisition (`PACE`), organic social & B2B outreach (merged from Growovo), creative/lander compliance, and 3-tier net-profit attribution | Engineering preview (`v2.1.5`) |
-| Core Mainline 3 | **[Resovo](https://github.com/roy-tong/Resovo)** | Empirical & scientific research workbench: 24-source primary market/user research & seven-node pain graph (merged from Askovo), 7-primitive deterministic research continuity kernel, signal briefs & HTML decks | Engineering preview (`v1.3.6`) |
-| Creator Track | **[Vidovo](https://github.com/roy-tong/Vidovo)** | Independent open-source spatial cinematography & panoramic editing runtime (`Understand → Plan → Render` with built-in UEP engine for CapCut, Premiere Pro, DaVinci Resolve + MP4) | Open-source preview (`v1.25.6`) |
+| Core Mainline 1 | **[Verovo](https://github.com/roy-tong/verovo)** | AI bill & Proof Bundle verification ([![GitHub Stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=flat-square)](https://github.com/roy-tong/Verovo/stargazers)): audit charges, verify task delivery (`CPAO`), and select tools & sources with zero pay-to-rank (`route-bench` / `content-audit`) | Open-source flagship (`v2.2.0`) |
+| Core Mainline 2 | **[Adovo](https://github.com/roy-tong/Adovo)** | Full-channel commercial growth engine: 11-channel paid acquisition (`PACE`), organic social & B2B outreach (merged from Growovo), creative/lander compliance, and 3-tier net-profit attribution | Engineering preview (`v2.2.0`) |
+| Core Mainline 3 | **[Resovo](https://github.com/roy-tong/Resovo)** | Empirical & scientific research workbench: 24-source primary market/user research & seven-node pain graph (merged from Askovo), 7-primitive deterministic research continuity kernel, signal briefs & HTML decks | Engineering preview (`v1.4.0`) |
+| Creator Track | **[Vidovo](https://github.com/roy-tong/Vidovo)** | Independent open-source spatial cinematography & panoramic editing runtime (`Understand → Plan → Render` with built-in UEP engine for CapCut, Premiere Pro, DaVinci Resolve + MP4) | Open-source preview (`v1.25.7`) |
 
 > **2026-12-27 Portfolio Consolidation:** **[Askovo](https://github.com/roy-tong/askovo)** (primary demand validation) is now integrated into **Resovo**; **[Growovo](https://github.com/roy-tong/Growovo)** (organic social, community & B2B outreach) is now integrated into **Adovo**; **[Folovo](https://github.com/roy-tong/Folovo)** splits marketing creative/lander checks into **Adovo** and research essays/HTML decks into **Resovo**. Standalone CLI packages (`askovo`, `growovo`, `folovo`) remain available as compatibility aliases.
 
@@ -65,10 +65,10 @@ All OVO Lab systems share open contracts, local-first runtimes, and deterministi
 pipx install verovo && verovo review --sample
 
 # Adovo — full-channel growth pilot (11 paid channels + organic outreach)
-pip install "git+https://github.com/roy-tong/Adovo.git@v2.1.5" && adovo pilot demo
+pip install "git+https://github.com/roy-tong/Adovo.git@v2.2.0" && adovo pilot demo
 
 # Resovo — unified market & scientific research workbench
-pip install "git+https://github.com/roy-tong/Resovo.git@v1.3.6" && resovo --version
+pip install "git+https://github.com/roy-tong/Resovo.git@v1.4.0" && resovo --version
 
 # Vidovo — spatial cinematography & panoramic video editing (Creator Track)
 pipx install vidovo && vidovo --version

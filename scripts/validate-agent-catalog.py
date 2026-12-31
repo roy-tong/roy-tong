@@ -18,8 +18,8 @@ README_ZH_PATH = ROOT / "README.zh-CN.md"
 ROUTER_PATH = ROOT / "skills" / "find-research-tool" / "SKILL.md"
 EXPECTED_IDS = {
     "verovo",
-    "askovo",
-    "growovo",
+    "resovo",
+    "adovo",
     "research-monitor",
     "bilibili-video-to-transcript",
     "ai-product-research-library",
@@ -153,26 +153,26 @@ def main() -> int:
         fail(f"catalog is missing expected tool ids: {', '.join(sorted(missing_ids))}")
 
     by_id = {tool["id"]: tool for tool in tools}
-    askovo = by_id["askovo"]
-    askovo_inputs = " ".join(askovo["input"]).lower()
+    resovo = by_id["resovo"]
+    resovo_inputs = " ".join(resovo["input"]).lower()
     for required in ("product decision", "decision owner", "existing"):
-        if required not in askovo_inputs:
-            fail(f"Askovo input must route a decision task, missing: {required}")
-    if "sample size 100000" in askovo["invoke_example"]:
-        fail("Askovo invoke_example must not route a product decision to a collection quota")
+        if required not in resovo_inputs:
+            fail(f"Resovo input must keep buyer decision routing, missing: {required}")
+    if "sample size 100000" in resovo["invoke_example"]:
+        fail("Resovo invoke_example must not route a product decision to a collection quota")
     for required in ("Decision Brief", "proceed, wait or stop"):
-        if required not in askovo["invoke_example"]:
-            fail(f"Askovo invoke_example must request a decision deliverable: {required}")
+        if required not in resovo["invoke_example"]:
+            fail(f"Resovo invoke_example must request a decision deliverable: {required}")
 
-    growovo = by_id["growovo"]
-    growovo_constraints = " ".join(growovo["constraints"])
-    if "user-visible supervised route" in growovo_constraints:
-        fail("Growovo must not route tasks to forbidden non-API X browser writes")
-    for required in ("Writes default to live", "owner-attested", "platform permission", "Unknown outcomes stop for human review"):
-        if required not in growovo_constraints:
-            fail(f"Growovo constraints are missing current authorization or execution boundary: {required}")
-    if "proof-bundle" not in growovo["first_success"]["success"]:
-        fail("Growovo first_success must include the demo Proof Bundle")
+    adovo = by_id["adovo"]
+    adovo_constraints = " ".join(adovo["constraints"])
+    if "user-visible supervised route" in adovo_constraints:
+        fail("Adovo must not route tasks to forbidden non-API X browser writes")
+    for required in ("PAUSED-first", "signed mandate", "owner-attested", "platform permission", "Unknown outcomes stop for human review"):
+        if required not in adovo_constraints:
+            fail(f"Adovo constraints are missing current authorization or execution boundary: {required}")
+    if "event_chain.valid=true" not in adovo["first_success"]["success"]:
+        fail("Adovo first_success must cite the verified offline pilot event-chain result")
     if "authorized X or email campaign" in router_text:
         fail("router fallback must not offer X campaign execution")
 

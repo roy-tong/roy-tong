@@ -44,10 +44,10 @@ GitHub 上放着 **OVO Lab Research** 和 **OVO Lab Ventures** 背后的全部�
 
 | 业务轨道 | 项目 | 角色与交付 | 当前状态 |
 | --- | --- | --- | --- |
-| 核心主线 1 | **[Verovo](https://github.com/roy-tong/verovo)** | AI 经济核验与优选目录（`466★`）：核对 AI 与渠道账单、校验 `ovo.proof/1` 交付证明包（`CPAO`），零买榜费优选工具与信息源（`route-bench` / `content-audit`） | 开源旗舰（`v2.1.2`） |
-| 核心主线 2 | **[Adovo](https://github.com/roy-tong/Adovo)** | 全渠道商业增长引擎：国内外 11 渠道买量策略与水分审计（`PACE`）、有机社媒与 B2B 外联回读（并入原 Growovo）、广告脚本与商品页改稿单、三层净毛利归因 | 工程预览（`v2.1.5`） |
-| 核心主线 3 | **[Resovo](https://github.com/roy-tong/Resovo)** | 实证研究与知识工作台：24 源一手买手研究与七节点痛点主链（并入原 Askovo）、7 原语确定性科研防漂移内核、多源行业简报与静态 HTML Deck | 工程预览（`v1.3.6`） |
-| 创作者支线 | **[Vidovo](https://github.com/roy-tong/Vidovo)** | 独立面向全景玩家与视频剪辑师的开源空间摄影与智能剪辑运行时（`Understand → Plan → Render`，内置 UEP 时间线引擎，交付 MP4 与 CapCut / Premiere / Resolve 工程） | 开源预览（`v1.25.6`） |
+| 核心主线 1 | **[Verovo](https://github.com/roy-tong/verovo)** | AI 经济核验与优选目录（[![GitHub Stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=flat-square)](https://github.com/roy-tong/Verovo/stargazers)）：核对 AI 与渠道账单、校验 `ovo.proof/1` 交付证明包（`CPAO`），零买榜费优选工具与信息源（`route-bench` / `content-audit`） | 开源旗舰（`v2.2.0`） |
+| 核心主线 2 | **[Adovo](https://github.com/roy-tong/Adovo)** | 全渠道商业增长引擎：国内外 11 渠道买量策略与水分审计（`PACE`）、有机社媒与 B2B 外联回读（并入原 Growovo）、广告脚本与商品页改稿单、三层净毛利归因 | 工程预览（`v2.2.0`） |
+| 核心主线 3 | **[Resovo](https://github.com/roy-tong/Resovo)** | 实证研究与知识工作台：24 源一手买手研究与七节点痛点主链（并入原 Askovo）、7 原语确定性科研防漂移内核、多源行业简报与静态 HTML Deck | 工程预览（`v1.4.0`） |
+| 创作者支线 | **[Vidovo](https://github.com/roy-tong/Vidovo)** | 独立面向全景玩家与视频剪辑师的开源空间摄影与智能剪辑运行时（`Understand → Plan → Render`，内置 UEP 时间线引擎，交付 MP4 与 CapCut / Premiere / Resolve 工程） | 开源预览（`v1.25.7`） |
 
 > **2026-12-27 产品线整合说明：** 原 **[Askovo](https://github.com/roy-tong/askovo)**（一手需求验证）并入 **Resovo**；原 **[Growovo](https://github.com/roy-tong/Growovo)**（有机社区、内容与 B2B 外联）并入 **Adovo**；原 **[Folovo](https://github.com/roy-tong/Folovo)** 营销素材与落地页能力并入 **Adovo**、深度研究与 HTML Deck 编译能力并入 **Resovo**。历史独立 CLI（`askovo`、`growovo`、`folovo`）保留向后兼容。
 
@@ -65,10 +65,10 @@ OVO Lab 各条主线共享开源契约、本地优先运行时与原生 Rust/WAS
 pipx install verovo && verovo review --sample
 
 # Adovo — 全渠道商业增长试点（11 买量渠道 + 有机外联）
-pip install "git+https://github.com/roy-tong/Adovo.git@v2.1.5" && adovo pilot demo
+pip install "git+https://github.com/roy-tong/Adovo.git@v2.2.0" && adovo pilot demo
 
 # Resovo — 市场实证与学术研究统一工作台
-pip install "git+https://github.com/roy-tong/Resovo.git@v1.3.6" && resovo --version
+pip install "git+https://github.com/roy-tong/Resovo.git@v1.4.0" && resovo --version
 
 # Vidovo — 空间摄影与全景智能剪辑（独立创作者支线）
 pipx install vidovo && vidovo --version

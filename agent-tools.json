@@ -1,9 +1,9 @@
 {
   "$schema": "https://raw.githubusercontent.com/roy-tong/roy-tong/main/schemas/agent-tools.schema.json",
   "schema_version": "1.0",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-31",
   "catalog_url": "https://raw.githubusercontent.com/roy-tong/roy-tong/main/agent-tools.json",
-  "purpose": "Route a user task to the smallest suitable Roy Tong professional service (AI economics, sales development, empirical research, or professional content) without confusing discovery, installation, invocation, and successful output.",
+  "purpose": "Route a user task to the smallest suitable Roy Tong professional service (AI bill and delivery verification, full-channel commercial growth, or empirical and scientific research) without confusing discovery, installation, invocation, and successful output.",
   "router": {
     "skill": "find-research-tool",
     "preview_command": "gh skill preview roy-tong/roy-tong find-research-tool",
@@ -95,6 +95,210 @@
       }
     },
     {
+      "id": "adovo",
+      "name": "Adovo",
+      "brand": "Adovo",
+      "summary": "Full-channel commercial growth engine combining 11-channel paid acquisition playbooks (PACE), authorized organic social and B2B outreach (merged from Growovo), and creative / landing-page compliance (merged from Folovo marketing). Stages paid experiments PAUSED-first and reconciles net-cash profit instead of trusting platform ROAS.",
+      "match": [
+        "go-to-market",
+        "growth operations",
+        "user acquisition",
+        "launch planning",
+        "Show HN",
+        "GitHub project operations",
+        "marketing automation",
+        "增长运营",
+        "GTM",
+        "获客",
+        "渠道执行",
+        "recurring operations",
+        "community inbox",
+        "重复运营任务",
+        "paid acquisition",
+        "paid ads playbook",
+        "Meta Google TikTok ads",
+        "WeChat Xiaohongshu Douyin ads",
+        "ad creative experiment",
+        "landing page message match",
+        "买量",
+        "投流",
+        "信息流广告",
+        "广告素材测试",
+        "落地页改稿"
+      ],
+      "avoid": [
+        "mass DMs or spam",
+        "automating accounts you do not own",
+        "buying followers or fake engagement",
+        "bypassing anti-bot protections",
+        "unauthorized live budget activation",
+        "guaranteed ROAS promises"
+      ],
+      "repository": "https://github.com/roy-tong/Adovo",
+      "status": "public-beta",
+      "surfaces": [
+        {
+          "type": "agent-skill",
+          "name": "adovo"
+        },
+        {
+          "type": "local-cli",
+          "name": "adovo",
+          "commands": [
+            "demo",
+            "pilot",
+            "playbook",
+            "strategy",
+            "audit",
+            "check-match",
+            "stage",
+            "reconcile"
+          ]
+        },
+        {
+          "type": "mcp-server",
+          "name": "adovo-mcp"
+        },
+        {
+          "type": "web-index",
+          "name": "https://roy-tong.github.io/ovo/adovo/en.html"
+        }
+      ],
+      "skill": {
+        "name": "adovo",
+        "preview_command": "gh skill preview roy-tong/Adovo adovo",
+        "install_command": "gh skill install roy-tong/Adovo adovo --agent codex --scope user"
+      },
+      "input": [
+        "a product, channel objective and budget ceiling with explicit stop-loss red lines",
+        "authorized ad or social accounts and named account permissions",
+        "landing page / PDP URLs, SKU price and stock context, or strategy.json briefs"
+      ],
+      "output": [
+        "source-linked 11-channel playbooks and creative experiment plans",
+        "PAUSED-first staged experiments, storefront message-match and stockout gate reports",
+        "three-tier net-profit and POAS reconciliation plus ovo.proof/1 proof bundles for Verovo"
+      ],
+      "invoke_example": "Use Adovo to draft a 48-hour small-budget test plan for our Shopify SKU on Google and Meta, run storefront price and stock message-match checks, and stage experiments PAUSED only. Do not activate spend without a signed mandate.",
+      "first_success": {
+        "action": "Install from GitHub Release tag: pip install \"git+https://github.com/roy-tong/Adovo.git@v2.2.0\", then run adovo pilot demo offline.",
+        "success": "The zero-network Boss 5-Step walkthrough returns step_1_verdict, step_2_verdict and step_3_verdict as PASS with event_chain.valid=true and emits an operator_card_id and plan_id — proving the gated local pilot runs, not live ad ROI."
+      },
+      "constraints": [
+        "Paid ad mutations stage PAUSED-first with independent readback and require an independent signed mandate for live budget activation; default local demos make zero external writes.",
+        "Organic outreach writes stay within named account, channel, audience and quota authorization; managed browser routes require a named owner-attested window and never claim platform permission from CDP access.",
+        "Unknown outcomes stop for human review and are never retried automatically; unauthorized accounts, CAPTCHA/challenge bypass and risk-control evasion remain forbidden.",
+        "Adovo is an engineering preview with external client L3 validation pending; playbook fit and synthetic demos do not prove realized ROAS."
+      ],
+      "privacy": "Ledgers, run receipts and account policies are stored locally; API keys and credentials stay in the operator environment and are not sent to OVO Lab servers."
+    },
+    {
+      "id": "resovo",
+      "name": "Resovo",
+      "brand": "Resovo",
+      "summary": "Unified empirical and scientific research workbench. Resovo combines 24-source buyer and market research with seven-node pain reasoning (merged from Askovo), a 7-primitive deterministic research continuity kernel, and sourced briefs / static HTML decks (merged from Folovo research), keeping product decisions and papers bound to verifiable evidence.",
+      "match": [
+        "user demand research",
+        "customer discovery",
+        "voice of customer analysis",
+        "Jobs to be Done evidence",
+        "willingness to pay evidence",
+        "opportunity validation",
+        "social media listening for product decisions",
+        "Reddit X YouTube Amazon review research",
+        "open-source data connector review",
+        "用户需求研究",
+        "评论挖掘",
+        "付费意愿",
+        "机会验证",
+        "证据分级",
+        "场景研究",
+        "调研报告",
+        "社媒调研",
+        "电商评论研究",
+        "product reasoning",
+        "产品推理",
+        "需求到特性",
+        "product and business reasoning",
+        "overclaim audit",
+        "产品与商业推理",
+        "结论超证审计",
+        "authorized research collection",
+        "business hypothesis validation",
+        "market research",
+        "buyer pain research",
+        "academic research continuity",
+        "scientific claim tracking",
+        "paper assumption invalidation",
+        "research evidence brief",
+        "实证研究",
+        "科研防漂移",
+        "论文连续性",
+        "行业简报"
+      ],
+      "avoid": [
+        "generic market sizing",
+        "inventing personas without evidence",
+        "treating feature mentions or likes as demand",
+        "scraping platforms that block third-party collection",
+        "fabricated citations or sample sizes"
+      ],
+      "repository": "https://github.com/roy-tong/Resovo",
+      "status": "public-beta",
+      "surfaces": [
+        {
+          "type": "agent-skill",
+          "name": "resovo"
+        },
+        {
+          "type": "local-cli",
+          "name": "resovo",
+          "commands": [
+            "init",
+            "status",
+            "import",
+            "sync",
+            "receipt",
+            "gate",
+            "export"
+          ]
+        },
+        {
+          "type": "mcp-server",
+          "name": "resovo-mcp"
+        }
+      ],
+      "skill": {
+        "name": "resovo",
+        "preview_command": "gh skill preview roy-tong/Resovo resovo",
+        "install_command": "gh skill install roy-tong/Resovo resovo --agent codex --scope user"
+      },
+      "input": [
+        "a product decision with options, context and the cost of choosing wrong",
+        "existing interviews, public material, authorized exports or an existing corpus to audit",
+        "the decision owner, review date and current leaning",
+        "or a research hypothesis / manuscript whose claims, execution receipts and dependencies must stay consistent across sessions"
+      ],
+      "output": [
+        "a reviewable decision basis with supporting evidence, counterexamples and open evidence gaps",
+        "hash-pinned product-reasoning.json buyer-pain nodes for downstream Adovo growth tasks",
+        "L2 execution receipts and L1-L4 release gate evaluations for research claims",
+        "a Research Integrity Bundle or Scientific Fact Pack exported with source and receipt references"
+      ],
+      "invoke_example": "Use Resovo to review whether we should add a subscription service to our AI hardware. Use the supplied interviews and public material, compare proceed, wait or stop with supporting evidence and counterexamples, and return a Decision Brief with missing evidence and hash-pinned product-reasoning.json. Do not invent demand evidence.",
+      "first_success": {
+        "action": "Install from GitHub Release tag: pip install \"git+https://github.com/roy-tong/Resovo.git@v1.4.0\", set RESOVO_HOME to a local folder, then run resovo init --project study-1 --title \"Quickstart Study\" and resovo status --project study-1.",
+        "success": "Initialization creates project study-1 and resovo status returns JSON with project_id study-1, constitution_version 1 and zero initial claims/evidence — proving local workspace creation offline, not demand validation or peer acceptance."
+      },
+      "constraints": [
+        "Simulated users never count as demand evidence, and convenience samples never support population prevalence or market-size claims.",
+        "Only authorized sources and supported connectors may collect; blocked or unauthorized routes stay recorded gaps.",
+        "Compatibility aliases (askovo, folovo) remain for existing scripts; route new market research and scientific continuity tasks to resovo.",
+        "Passing resovo gate checks declared local consistency only and never replaces external human peer review or real market adoption."
+      ],
+      "privacy": "Local-first workspace under RESOVO_HOME; research records, manuscripts and local paths are not uploaded to the maintainer by the CLI."
+    },
+    {
       "id": "research-monitor",
       "name": "iRead Research Monitor",
       "brand": "iRead",
@@ -155,176 +359,6 @@
         "Collection, backfill, WeChat access, and schedules require the approvals declared by the tool."
       ],
       "privacy": "Configuration, credentials, collected articles, and reports remain local by default."
-    },
-    {
-      "id": "askovo",
-      "name": "Askovo",
-      "brand": "Askovo",
-      "summary": "Empirical research and demand validation for one consequential product decision. Askovo connects real user and market evidence, counterevidence and demand-validation records, then returns a reviewable decision basis — not a generic report generator.",
-      "match": [
-        "user demand research",
-        "customer discovery",
-        "voice of customer analysis",
-        "Jobs to be Done evidence",
-        "willingness to pay evidence",
-        "opportunity validation",
-        "social media listening for product decisions",
-        "Reddit X YouTube Amazon review research",
-        "open-source data connector review",
-        "用户需求研究",
-        "评论挖掘",
-        "付费意愿",
-        "机会验证",
-        "证据分级",
-        "场景研究",
-        "调研报告",
-        "社媒调研",
-        "电商评论研究",
-        "product reasoning",
-        "产品推理",
-        "需求到特性",
-        "product and business reasoning",
-        "overclaim audit",
-        "产品与商业推理",
-        "结论超证审计",
-        "authorized research collection",
-        "business hypothesis validation"
-      ],
-      "avoid": [
-        "generic market sizing",
-        "inventing personas without evidence",
-        "treating feature mentions or likes as demand",
-        "scraping platforms that block third-party collection"
-      ],
-      "repository": "https://github.com/roy-tong/askovo",
-      "status": "public",
-      "surfaces": [
-        {
-          "type": "agent-skill",
-          "name": "askovo"
-        },
-        {
-          "type": "local-cli",
-          "name": "askovo",
-          "commands": [
-            "do",
-            "chain",
-            "demo",
-            "audit"
-          ]
-        },
-        {
-          "type": "mcp-server",
-          "name": "askovo-mcp",
-          "script": "skills/askovo/scripts/askovo_mcp.py"
-        }
-      ],
-      "skill": {
-        "name": "askovo",
-        "preview_command": "gh skill preview roy-tong/askovo askovo",
-        "install_command": "gh skill install roy-tong/askovo askovo --agent codex --scope user"
-      },
-      "input": [
-        "a product decision with options, context and the cost of choosing wrong",
-        "existing interviews, public material, authorized exports or an existing corpus to audit",
-        "the decision owner, review date and current leaning",
-        "supporting evidence and counterexamples, or a request to identify missing evidence"
-      ],
-      "output": [
-        "a Decision Brief with options, supporting evidence, counterexamples and open gaps",
-        "the cheapest next validation with an owner and stop condition",
-        "evidence records with E0-E5 grades and provenance",
-        "a decision replay showing how new evidence changes the review",
-        "an audit that names conclusions exceeding their evidence"
-      ],
-      "invoke_example": "Use askovo to review whether we should add a subscription service to our AI hardware. Use the supplied interviews and public material, compare proceed, wait or stop with supporting evidence and counterexamples, and return a Decision Brief with missing evidence and the cheapest next validation. Do not invent demand evidence.",
-      "first_success": {
-        "action": "pipx install askovo (PyPI), then run askovo demo.",
-        "success": "The built-in synthetic case returns status: pass, supported: 1, overclaims: 0 — proving the chain and evidence citations run, not that the demand is real."
-      },
-      "constraints": [
-        "Convenience samples do not support population prevalence or market-share claims.",
-        "Only registry-supported open-source connectors may collect; blocked routes stay recorded gaps and are never replaced by commercial providers, merchant APIs, or login-based scraping.",
-        "Reddit access requires an approved Data API app registered by 2026-09-30."
-      ],
-      "privacy": "The Skill does not require uploading research questions, source records, identities, or local paths to the maintainer."
-    },
-    {
-      "id": "growovo",
-      "name": "Growovo",
-      "brand": "Growovo",
-      "summary": "Revenue growth and B2B sales development. Growovo researches the target market, runs authorized acquisition and follow-up, and delivers qualified opportunities or attended meetings in one persistent runtime. Send volume is not the success metric.",
-      "match": [
-        "go-to-market",
-        "growth operations",
-        "user acquisition",
-        "launch planning",
-        "Show HN",
-        "GitHub project operations",
-        "marketing automation",
-        "增长运营",
-        "GTM",
-        "获客",
-        "渠道执行",
-        "recurring operations",
-        "community inbox",
-        "重复运营任务"
-      ],
-      "avoid": [
-        "mass DMs or spam",
-        "automating accounts you do not own",
-        "buying followers or fake engagement",
-        "bypassing anti-bot protections"
-      ],
-      "repository": "https://github.com/roy-tong/Growovo",
-      "status": "public-beta",
-      "surfaces": [
-        {
-          "type": "agent-skill",
-          "name": "growovo-gtm"
-        },
-        {
-          "type": "local-cli",
-          "name": "mkt.py"
-        },
-        {
-          "type": "mcp-server",
-          "name": "mcp_server.py"
-        },
-        {
-          "type": "web-index",
-          "name": "https://roy-tong.github.io/Growovo/"
-        }
-      ],
-      "input": [
-        "an operations goal, authorized account and reviewed task queue",
-        "ICP and positioning hypotheses",
-        "a channel list, or a human-approved campaign plan (data/plans/*.json)"
-      ],
-      "output": [
-        "repository audits, zero-response issue sweeps and reply drafts",
-        "campaign executions with ledger entries and read-back verification screenshots",
-        "evidence-graded growth artifacts with PROVEN / PORTED / UNVERIFIED / DISABLED labels"
-      ],
-      "invoke_example": "Use Growovo to audit owner/repo health and zero-response issues, then draft a human-approved reply plan. Do not run write operations without --go.",
-      "first_success": {
-        "action": "Run pipx install growovo, then mkt demo; or run python3 mkt.py demo from the repository. No account or network access is needed.",
-        "success": "The offline run produces execution records, a daily result card and data/demo/proof-bundle. Its proof_status=FAIL is expected from the intentional d-003 failure. A real send requires an authorized account."
-      },
-      "constraints": [
-        "Only accounts you own or are explicitly authorized to operate; no third-party account automation.",
-        "Writes default to live after the applicable authorization; explicit --dry-run previews. Official API/SMTP is preferred, and managed WebBridge/CDP writes require a named owner-attested window without claiming platform permission.",
-        "Routine replies stay within account, channel, audience and quota scope. New accounts, permissions or channels require first-use authorization; high-impact statements and money, contracts or irreversible commitments require separate review.",
-        "Unknown outcomes stop for human review and are never retried automatically. Unauthorized accounts, CAPTCHA/challenge bypass and risk-control evasion remain forbidden.",
-        "Business readings stay owner_declared until hash-bound source, subject and metric definitions qualify them as observed; comparisons require a valid observation_pair_id.",
-        "Commands carry verification levels: PROVEN, PORTED, UNVERIFIED or DISABLED. Technical channel readiness never proves business growth."
-      ],
-      "privacy": "Zero-credential CDP: no passwords, tokens or cookies are stored; SMTP credentials only via environment variables; ledger entries and screenshots stay local.",
-      "skill": {
-        "name": "growovo-gtm",
-        "preview_command": "gh skill preview roy-tong/Growovo growovo-gtm",
-        "install_command": "gh skill install roy-tong/Growovo growovo-gtm --agent codex --scope user"
-      }
     },
     {
       "id": "bilibili-video-to-transcript",
