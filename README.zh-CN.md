@@ -21,10 +21,10 @@
 ## 三个你可以自己核验的结果
 
 1. **一张 $100 的 AI 账单分毫不差，为什么续约还是不划算？**
-   在 [Verovo](https://github.com/roy-tong/verovo) `v2.3.0` 的离线合同样例里，账单金额与约定的 $100 完全一致，但交付不合格：买方约定最多允许 2 次人工接管，实际发生了 5 次，还缺 1 份完成记录。
+   在 [Verovo](https://github.com/roy-tong/verovo) `v2.3.1` 的离线合同样例里，账单金额与约定的 $100 完全一致，但交付不合格：买方约定最多允许 2 次人工接管，实际发生了 5 次，还缺 1 份完成记录。
 
    ```bash
-   pipx install verovo==2.3.0 && verovo review --sample
+   pipx install verovo==2.3.1 && verovo review --sample
    ```
 
    ```text
@@ -57,9 +57,9 @@
 
 更新日期：2027-01-02。
 
-- **2027-01-02 — Verovo 买方重开窗口核验：** 合入外部贡献者 `milddrunker` 的 [PR #173](https://github.com/roy-tong/Verovo/pull/173)（关闭 [#166](https://github.com/roy-tong/Verovo/issues/166)），通过可选字段 `recontact_observed_until` 区分「完整的 72 小时观察窗口」与「未导全的日志」。该 PR 合入 `main` 时 `v2.3.0` 已发布，**尚未进入** PyPI 上的 `2.3.0` 包，发版跟进另行处理。
+- **2027-01-02 — Verovo `v2.3.1` 发布：** 合入外部贡献者 `milddrunker` 的 [PR #173](https://github.com/roy-tong/Verovo/pull/173)（关闭 [#166](https://github.com/roy-tong/Verovo/issues/166)），通过可选字段 `recontact_observed_until` 区分「完整的 72 小时观察窗口」与「未导全的日志」。已于 2027-01-02 随 PyPI [`v2.3.1`](https://github.com/roy-tong/Verovo/releases/tag/v2.3.1) 发布，并同步补上窗口外时间戳仍需完整覆盖证明的回归修复。
 - **2027-01-02 — 更正公开证据标签：** 将基准表中两个由维护者自行发布修复的条目从「PR merged（PR 已合入）」改标为「maintainer adopted（维护者采纳）」，并把 27 个合入 PR 拆回真实构成（20 个代码/价格/兼容性/测试修改、1 个评测夹具、6 个目录收录）。[基准与标签页](https://roy-tong.github.io/ovo/benchmark/en.html)。
-- **2026-12-31 — Verovo 2.3.0 发布：** [Release `v2.3.0`](https://github.com/roy-tong/Verovo/releases/tag/v2.3.0) 已上 PyPI（即上方固定版本命令）。另于 12 月 30 日合入贡献者 `rksharma-owg` 的 [PR #171](https://github.com/roy-tong/Verovo/pull/171)，修复分享摘要中 Claude Code 运行时标签的保留问题。
+- **2026-12-31 — Verovo 2.3.0 基线：** [Release `v2.3.0`](https://github.com/roy-tong/Verovo/releases/tag/v2.3.0) 在 PyPI 发布。另于 12 月 30 日合入贡献者 `rksharma-owg` 的 [PR #171](https://github.com/roy-tong/Verovo/pull/171)，修复分享摘要中 Claude Code 运行时标签的保留问题。
 
 ---
 
@@ -82,7 +82,7 @@
 
 | 业务轨道 | 项目 | 角色与交付 | 当前状态 |
 | --- | --- | --- | --- |
-| 核心主线 | **[Verovo](https://github.com/roy-tong/verovo)** | *Know what your agents cost. Know what they deliver.* AI 经济核验与优选目录（[![GitHub Stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=flat-square)](https://github.com/roy-tong/Verovo/stargazers)）：核对 AI 与渠道账单、校验 `ovo.proof/1` 交付证明包（`CPAO`），零买榜费优选工具与信息源（`route-bench` / `content-audit`） | 开源旗舰（`v2.3.0`） |
+| 核心主线 | **[Verovo](https://github.com/roy-tong/verovo)** | *Know what your agents cost. Know what they deliver.* AI 经济核验与优选目录（[![GitHub Stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=flat-square)](https://github.com/roy-tong/Verovo/stargazers)）：核对 AI 与渠道账单、校验 `ovo.proof/1` 交付证明包（`CPAO`），零买榜费优选工具与信息源（`route-bench` / `content-audit`） | 开源旗舰（`v2.3.1`） |
 | 创作者支线 | **[Vidovo](https://github.com/roy-tong/Vidovo)** | 独立面向全景玩家与视频剪辑师的开源空间摄影与智能剪辑运行时（`Understand → Plan → Render`，内置 UEP 时间线引擎，交付 MP4 与 CapCut / Premiere / Resolve 工程） | 开源预览（`v1.25.7`） |
 | 核心主线 | **[Resovo](https://github.com/roy-tong/Resovo)** | 实证研究与知识工作台：24 源一手买手研究与七节点痛点主链（并入原 Askovo）、7 原语确定性科研防漂移内核、多源行业简报与静态 HTML Deck | 工程预览（`v1.4.0`） |
 | 核心主线 | **[Adovo](https://github.com/roy-tong/Adovo)** | 全渠道商业增长引擎：国内外 11 渠道买量策略与水分审计（`PACE`）、有机社媒与 B2B 外联回读（并入原 Growovo）、广告脚本与商品页改稿单、三层净毛利归因 | 工程预览（`v2.2.0`） |
@@ -100,7 +100,7 @@ OVO Lab 各条主线共享开源契约、本地优先运行时与原生 Rust/WAS
 
 ```bash
 # Verovo — 核验供应商账单、交付证明包与工具优选
-pipx install verovo==2.3.0 && verovo review --sample
+pipx install verovo==2.3.1 && verovo review --sample
 
 # Adovo — 全渠道商业增长试点（11 买量渠道 + 有机外联）
 pip install "git+https://github.com/roy-tong/Adovo.git@v2.2.0" && adovo pilot demo
