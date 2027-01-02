@@ -12,16 +12,54 @@
   <a href="https://roy-tong.github.io/ovo/llms.txt"><img alt="Agent manifest" src="https://img.shields.io/badge/Agent-llms.txt-0c0e0d?style=flat-square&labelColor=0c0e0d&color=89918b"></a>
 </p>
 
-你好，我是 **Roy Tong**。过去十年在金融风控数据、AI 视频和影像硬件里折腾过不少产品，也自己创过业、踩过坑。现在主要在做 **[OVO Lab](https://roy-tong.github.io/ovo/)**——一边琢磨 AI 时代「花了多少钱、到底值不值」这套新账该怎么算，一边写能直接上手的开源工具。
+我是 **Roy Tong**，**[OVO Lab](https://roy-tong.github.io/ovo/)** 创立者。过去十年我做过金融数据系统、AI 视频产品和影像硬件。这三段经历让我反复测试同一个问题：
 
-GitHub 上放着 **OVO Lab Research** 和 **OVO Lab Ventures** 背后的全部代码、bug 复现和可运行样例。
+> **AI 说活干完了——接手的这个人手里到底有什么证据？什么才能说服接收方相信活真的干完了？**
 
-**最近折腾的几件事：**
-- **为什么停掉旧的 AI 应用创业、去了一趟大疆、再回来做 OVO** — [看完整故事](https://roy-tong.github.io/notes/why-i-stopped-my-ai-app-to-build-ovo/)
-- **翻完 110 多个开源 AI 计费工具** → 抓出 35 个工具反复踩进的 5 类算重钱 bug（最高虚高 2–5 倍），十几个修复已合进上游 — [看拆解实录](https://roy-tong.github.io/notes/one-message-three-charges/)
-- **11 小时发了 73 条推文，换来 0 个新 Star** → 顺手抓出平台静默吞帖，把独立回读和「未定」态写进了 Growovo — [看翻车复盘](https://roy-tong.github.io/notes/growovo-why-growth-is-the-bottleneck/)
+[个人博客](https://roy-tong.github.io/) · [OVO Lab 官网](https://roy-tong.github.io/ovo/) · [研究门户](https://roy-tong.github.io/academic/) · [X @elliwoodtong](https://x.com/elliwoodtong) · [OVO Discord](https://discord.gg/UqrM8MCXb)
 
-[个人博客](https://roy-tong.github.io/) · [OVO Lab 官网](https://roy-tong.github.io/ovo/) · [研究门户](https://roy-tong.github.io/academic/) · [X @elliwoodtong](https://x.com/elliwoodtong) · [Discord](https://discord.gg/UqrM8MCXb)
+## 三个你可以自己核验的结果
+
+1. **一张 $100 的 AI 账单分毫不差，为什么续约还是不划算？**
+   在 [Verovo](https://github.com/roy-tong/verovo) `v2.3.0` 的离线合同样例里，账单金额与约定的 $100 完全一致，但交付不合格：买方约定最多允许 2 次人工接管，实际发生了 5 次，还缺 1 份完成记录。
+
+   ```bash
+   pipx install verovo==2.3.0 && verovo review --sample
+   ```
+
+   ```text
+   CHARGES: PASS (1 checks; 0 evidence gaps)
+   DELIVERY: FAIL (2 checks; 1 evidence gaps)
+   ```
+
+   [说明与源码](https://github.com/roy-tong/Verovo#a-correct-bill-can-still-be-a-bad-renewal) · [OVO 官网](https://roy-tong.github.io/ovo/en.html)
+
+2. **两次 token 计数完全相同的请求，不能直接当重复请求删掉。**
+   我的修复已合入上游 [codeburn PR #1264](https://github.com/getagentseal/codeburn/pull/1264)：当 Codex 日志缺少 `total_token_usage` 时，改用源文件路径加物理记录偏移量作为标识，保留 token 数相同的不同请求，同时仍去掉同一记录的重复读取（在缺少累计计数时不声称跨文件重放去重）。回归测试：[`tests/codex-missing-cumulative.test.ts`](https://github.com/getagentseal/codeburn/blob/main/tests/codex-missing-cumulative.test.ts)。
+
+   我也在自己官网的账单自检工具里抓到过类似的 token 合并错误，公开修复并补上了浏览器回归测试集：[在线自检](https://roy-tong.github.io/ovo/checkup/) · [公开提交记录](https://github.com/roy-tong/ovo/commits/main/assets/bill-checkup.js)。
+
+   这部分工作的完整记录是：**截至 2027-01-02，共有 27 个 PR 合入 26 个外部仓库——其中 20 个是代码、价格、兼容性或测试修改，1 个是评测夹具贡献，6 个是 awesome 清单或目录收录**（[GitHub 搜索](https://github.com/search?q=author%3Aroy-tong+is%3Apr+is%3Amerged+-user%3Aroy-tong&type=pullrequests)）。逐工具的明细见[审计报告](https://github.com/roy-tong/Verovo/blob/main/campaigns/audit-report-2026-09.md)和[博客拆解](https://roy-tong.github.io/en/notes/five-token-accounting-bugs-110-trackers/)，不再用一个笼统的倍数概括所有工具。
+
+3. **AI 剪过的 360° 全景视频，剪辑师还能接着改吗？**
+   [Vidovo](https://github.com/roy-tong/Vidovo)（`v1.25.7`）通过内置 UEP 引擎同时交付 MP4 和可继续精剪的剪辑工程。**已验证：** macOS 上 CapCut 9.9.0 真机往返测试 7/7 通过（导入、打开、保存、重开、导出、画面、音频；24 帧最小工程导出 1080p `.mov`，`SSIM 0.99912`），以及真实 360° 原片测试（Insta360 X5、DJI Osmo 360，以及 11.1 分钟 5.7K 录像烘焙导出为 CapCut 原生草稿和 Premiere FCP7 XML，均为 `DELIVERED`）。**尚未验证（`UNCHECKED`）：** Premiere Pro / DaVinci Resolve 桌面真机宿主往返（`NLE-001`）和双人创作者盲评 Gold Set（`EVAL-001`）。
+
+   [实测展示](https://github.com/roy-tong/Vidovo/blob/main/docs/showcase-real-footage.md) · [互操作报告](https://github.com/roy-tong/Vidovo/blob/main/docs/interop-real-sample-report.md) · [待补外部 Gate](https://github.com/roy-tong/Vidovo/blob/main/docs/vidovo-external-blockers.md)
+
+   ```bash
+   # 本地无头编译与转换草稿（CapCut 真机往返测试需本机安装 CapCut）
+   pipx install vidovo==1.25.7
+   uep synthetic ./vidovo-demo --targets resolve,premiere
+   uep project convert ./vidovo-demo --target capcut --output ./capcut-draft --allow-bake --allow-partial
+   ```
+
+## 近期变更与公开更正
+
+更新日期：2027-01-02。
+
+- **2027-01-02 — Verovo 买方重开窗口核验：** 合入外部贡献者 `milddrunker` 的 [PR #173](https://github.com/roy-tong/Verovo/pull/173)（关闭 [#166](https://github.com/roy-tong/Verovo/issues/166)），通过可选字段 `recontact_observed_until` 区分「完整的 72 小时观察窗口」与「未导全的日志」。该 PR 合入 `main` 时 `v2.3.0` 已发布，**尚未进入** PyPI 上的 `2.3.0` 包，发版跟进另行处理。
+- **2027-01-02 — 更正公开证据标签：** 将基准表中两个由维护者自行发布修复的条目从「PR merged（PR 已合入）」改标为「maintainer adopted（维护者采纳）」，并把 27 个合入 PR 拆回真实构成（20 个代码/价格/兼容性/测试修改、1 个评测夹具、6 个目录收录）。[基准与标签页](https://roy-tong.github.io/ovo/benchmark/en.html)。
+- **2026-12-31 — Verovo 2.3.0 发布：** [Release `v2.3.0`](https://github.com/roy-tong/Verovo/releases/tag/v2.3.0) 已上 PyPI（即上方固定版本命令）。另于 12 月 30 日合入贡献者 `rksharma-owg` 的 [PR #171](https://github.com/roy-tong/Verovo/pull/171)，修复分享摘要中 Claude Code 运行时标签的保留问题。
 
 ---
 
@@ -44,10 +82,10 @@ GitHub 上放着 **OVO Lab Research** 和 **OVO Lab Ventures** 背后的全部�
 
 | 业务轨道 | 项目 | 角色与交付 | 当前状态 |
 | --- | --- | --- | --- |
-| 核心主线 1 | **[Verovo](https://github.com/roy-tong/verovo)** | AI 经济核验与优选目录（[![GitHub Stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=flat-square)](https://github.com/roy-tong/Verovo/stargazers)）：核对 AI 与渠道账单、校验 `ovo.proof/1` 交付证明包（`CPAO`），零买榜费优选工具与信息源（`route-bench` / `content-audit`） | 开源旗舰（`v2.2.0`） |
-| 核心主线 2 | **[Adovo](https://github.com/roy-tong/Adovo)** | 全渠道商业增长引擎：国内外 11 渠道买量策略与水分审计（`PACE`）、有机社媒与 B2B 外联回读（并入原 Growovo）、广告脚本与商品页改稿单、三层净毛利归因 | 工程预览（`v2.2.0`） |
-| 核心主线 3 | **[Resovo](https://github.com/roy-tong/Resovo)** | 实证研究与知识工作台：24 源一手买手研究与七节点痛点主链（并入原 Askovo）、7 原语确定性科研防漂移内核、多源行业简报与静态 HTML Deck | 工程预览（`v1.4.0`） |
+| 核心主线 | **[Verovo](https://github.com/roy-tong/verovo)** | *Know what your agents cost. Know what they deliver.* AI 经济核验与优选目录（[![GitHub Stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=flat-square)](https://github.com/roy-tong/Verovo/stargazers)）：核对 AI 与渠道账单、校验 `ovo.proof/1` 交付证明包（`CPAO`），零买榜费优选工具与信息源（`route-bench` / `content-audit`） | 开源旗舰（`v2.3.0`） |
 | 创作者支线 | **[Vidovo](https://github.com/roy-tong/Vidovo)** | 独立面向全景玩家与视频剪辑师的开源空间摄影与智能剪辑运行时（`Understand → Plan → Render`，内置 UEP 时间线引擎，交付 MP4 与 CapCut / Premiere / Resolve 工程） | 开源预览（`v1.25.7`） |
+| 核心主线 | **[Resovo](https://github.com/roy-tong/Resovo)** | 实证研究与知识工作台：24 源一手买手研究与七节点痛点主链（并入原 Askovo）、7 原语确定性科研防漂移内核、多源行业简报与静态 HTML Deck | 工程预览（`v1.4.0`） |
+| 核心主线 | **[Adovo](https://github.com/roy-tong/Adovo)** | 全渠道商业增长引擎：国内外 11 渠道买量策略与水分审计（`PACE`）、有机社媒与 B2B 外联回读（并入原 Growovo）、广告脚本与商品页改稿单、三层净毛利归因 | 工程预览（`v2.2.0`） |
 
 > **2026-12-27 产品线整合说明：** 原 **[Askovo](https://github.com/roy-tong/askovo)**（一手需求验证）并入 **Resovo**；原 **[Growovo](https://github.com/roy-tong/Growovo)**（有机社区、内容与 B2B 外联）并入 **Adovo**；原 **[Folovo](https://github.com/roy-tong/Folovo)** 营销素材与落地页能力并入 **Adovo**、深度研究与 HTML Deck 编译能力并入 **Resovo**。历史独立 CLI（`askovo`、`growovo`、`folovo`）保留向后兼容。
 
@@ -62,7 +100,7 @@ OVO Lab 各条主线共享开源契约、本地优先运行时与原生 Rust/WAS
 
 ```bash
 # Verovo — 核验供应商账单、交付证明包与工具优选
-pipx install verovo && verovo review --sample
+pipx install verovo==2.3.0 && verovo review --sample
 
 # Adovo — 全渠道商业增长试点（11 买量渠道 + 有机外联）
 pip install "git+https://github.com/roy-tong/Adovo.git@v2.2.0" && adovo pilot demo
@@ -103,6 +141,6 @@ gh skill install roy-tong/roy-tong find-research-tool --agent codex --scope user
 ## 正本事实与联系
 
 - **Roy Tong**（`@roy-tong`）— 创业者与独立研究者；**OVO Lab** 创立者。
-- **个人主页：** [roy-tong.github.io](https://roy-tong.github.io/) · **关于我：** [/about/](https://roy-tong.github.io/about/) · **联系：** [/support/](https://roy-tong.github.io/support/)
+- **个人主页：** [roy-tong.github.io](https://roy-tong.github.io/) · [English](https://roy-tong.github.io/en/) · **关于我：** [/about/](https://roy-tong.github.io/about/) · **联系：** [/support/](https://roy-tong.github.io/support/)
 - **OVO Lab：** [roy-tong.github.io/ovo/](https://roy-tong.github.io/ovo/) · **OVO Lab Research：** [roy-tong.github.io/academic/](https://roy-tong.github.io/academic/) · **Agent 清单：** [agent-tools.json](https://roy-tong.github.io/ovo/agent-tools.json)
 - **社区入口：** [X @elliwoodtong](https://x.com/elliwoodtong) · [OVO Lab Discord](https://discord.gg/UqrM8MCXb) · [English](README.md)
