@@ -21,10 +21,10 @@ I'm **Roy Tong**, founder of **[OVO Lab](https://roy-tong.github.io/ovo/en.html)
 ## Three results you can check yourself
 
 1. **A $100 AI bill adds up — why is it still a bad renewal?**
-   In [Verovo](https://github.com/roy-tong/verovo) `v2.3.0`'s offline sample contract, the invoice matches the agreed $100, but delivery fails the buyer's terms: at most 2 human takeovers were allowed, 5 happened, and 1 completion record is missing.
+   In [Verovo](https://github.com/roy-tong/verovo) `v2.3.1`'s offline sample contract, the invoice matches the agreed $100, but delivery fails the buyer's terms: at most 2 human takeovers were allowed, 5 happened, and 1 completion record is missing.
 
    ```bash
-   pipx install verovo==2.3.0 && verovo review --sample
+   pipx install verovo==2.3.1 && verovo review --sample
    ```
 
    ```text
@@ -57,9 +57,9 @@ I'm **Roy Tong**, founder of **[OVO Lab](https://roy-tong.github.io/ovo/en.html)
 
 Updated 2027-01-02.
 
-- **2027-01-02 — Verovo buyer reopen checks:** Merged external contributor `milddrunker`'s [PR #173](https://github.com/roy-tong/Verovo/pull/173) (closes [#166](https://github.com/roy-tong/Verovo/issues/166)) to distinguish complete 72h observation windows from incomplete exports via an optional `recontact_observed_until` timestamp. Merged to `main` after `v2.3.0` shipped — it is **not** in PyPI `2.3.0` yet; the released-package follow-up is tracked separately.
+- **2027-01-02 — Verovo `v2.3.1` released:** Merged external contributor `milddrunker`'s [PR #173](https://github.com/roy-tong/Verovo/pull/173) (closes [#166](https://github.com/roy-tong/Verovo/issues/166)) to distinguish complete 72h observation windows from incomplete exports via an optional `recontact_observed_until` timestamp. Released in PyPI [`v2.3.1`](https://github.com/roy-tong/Verovo/releases/tag/v2.3.1) on 2027-01-02 together with the post-window coverage regression guard.
 - **2027-01-02 — Corrected public evidence labels:** Reclassified two benchmark entries from "PR merged" to "maintainer adopted" where maintainers shipped the fix independently, and broke the 27-PR count down into its actual categories (20 code/pricing/compatibility/test, 1 evaluation fixture, 6 directory listings). [Benchmark & labels](https://roy-tong.github.io/ovo/benchmark/en.html).
-- **2026-12-31 — Verovo 2.3.0 released:** [Release `v2.3.0`](https://github.com/roy-tong/Verovo/releases/tag/v2.3.0) on PyPI (the pinned sample above). Also merged contributor `rksharma-owg`'s [PR #171](https://github.com/roy-tong/Verovo/pull/171) on Dec 30, preserving Claude Code runtime labels in share summaries.
+- **2026-12-31 — Verovo 2.3.0 released:** [Release `v2.3.1`](https://github.com/roy-tong/Verovo/releases/tag/v2.3.1) on PyPI (the pinned sample above). Also merged contributor `rksharma-owg`'s [PR #171](https://github.com/roy-tong/Verovo/pull/171) on Dec 30, preserving Claude Code runtime labels in share summaries.
 
 ---
 
@@ -82,7 +82,7 @@ Updated 2027-01-02.
 
 | Track | Project | Role & Deliverable | Current status |
 | --- | --- | --- | --- |
-| Core Mainline | **[Verovo](https://github.com/roy-tong/verovo)** | *Know what your agents cost. Know what they deliver.* AI bill & Proof Bundle verification ([![GitHub Stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=flat-square)](https://github.com/roy-tong/Verovo/stargazers)): audit charges, verify task delivery (`CPAO`), and select tools & sources with zero pay-to-rank (`route-bench` / `content-audit`) | Open-source flagship (`v2.3.0`) |
+| Core Mainline | **[Verovo](https://github.com/roy-tong/verovo)** | *Know what your agents cost. Know what they deliver.* AI bill & Proof Bundle verification ([![GitHub Stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=flat-square)](https://github.com/roy-tong/Verovo/stargazers)): audit charges, verify task delivery (`CPAO`), and select tools & sources with zero pay-to-rank (`route-bench` / `content-audit`) | Open-source flagship (`v2.3.1`) |
 | Creator Track | **[Vidovo](https://github.com/roy-tong/Vidovo)** | Independent open-source spatial cinematography & panoramic editing runtime (`Understand → Plan → Render` with built-in UEP engine for CapCut, Premiere Pro, DaVinci Resolve + MP4) | Open-source preview (`v1.25.7`) |
 | Core Mainline | **[Resovo](https://github.com/roy-tong/Resovo)** | Empirical & scientific research workbench: 24-source primary market/user research & seven-node pain graph (merged from Askovo), 7-primitive deterministic research continuity kernel, signal briefs & HTML decks | Engineering preview (`v1.4.0`) |
 | Core Mainline | **[Adovo](https://github.com/roy-tong/Adovo)** | Full-channel commercial growth engine: 11-channel paid acquisition (`PACE`), organic social & B2B outreach (merged from Growovo), creative/lander compliance, and 3-tier net-profit attribution | Engineering preview (`v2.2.0`) |
@@ -100,7 +100,7 @@ All OVO Lab systems share open contracts, local-first runtimes, and deterministi
 
 ```bash
 # Verovo — audit AI spend, Proof Bundles & zero-kickback tool selection
-pipx install verovo==2.3.0 && verovo review --sample
+pipx install verovo==2.3.1 && verovo review --sample
 
 # Adovo — full-channel growth pilot (11 paid channels + organic outreach)
 pip install "git+https://github.com/roy-tong/Adovo.git@v2.2.0" && adovo pilot demo
