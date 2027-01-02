@@ -12,16 +12,54 @@
   <a href="https://roy-tong.github.io/ovo/llms.txt"><img alt="Agent manifest" src="https://img.shields.io/badge/Agent-llms.txt-0c0e0d?style=flat-square&labelColor=0c0e0d&color=89918b"></a>
 </p>
 
-Hi, I'm **Roy Tong**. After ten years shipping financial data systems, AI video products, and imaging hardware, I run **[OVO Lab](https://roy-tong.github.io/ovo/en.html)** — half independent research on how AI agents spend and create value, half open-source tools for teams tired of guesswork.
+I'm **Roy Tong**, founder of **[OVO Lab](https://roy-tong.github.io/ovo/en.html)**. My background is in financial data systems, AI video products, and imaging hardware. The question I keep testing across all three:
 
-GitHub is where all the code, bug audits, and reproducible demos live behind **OVO Lab Research** and **OVO Lab Ventures**.
+> **AI says the work is done — what evidence does the person receiving it actually have? What would convince the person on the receiving end that the work is done?**
 
-**A few things I've been digging into lately:**
-- **Audited ~110 open-source AI cost trackers** → 35 of them overcount usage 2×–5× on duplicate JSONL rows; 45+ bugs filed and 14+ upstream fixes merged — [Read the writeup](https://roy-tong.github.io/en/notes/five-token-accounting-bugs-110-trackers/)
-- **109,429 two-year community comments** → shifted a hardware roadmap to validate software & export first — [Read the case](https://roy-tong.github.io/ovo/en-cases.html#askovo-evidence)
-- **73 posts in 11 hours, 0 new stars** → a public launch autopsy that caught silent platform drops and baked post-send readback into Growovo — [Read the autopsy](https://github.com/roy-tong/Growovo/blob/main/docs/launch-autopsy-20261105.md)
+[Blog & Notes](https://roy-tong.github.io/en/) · [OVO Lab](https://roy-tong.github.io/ovo/) · [Research](https://roy-tong.github.io/en/academic/) · [X @elliwoodtong](https://x.com/elliwoodtong) · [OVO Discord](https://discord.gg/UqrM8MCXb)
 
-[Blog & Notes](https://roy-tong.github.io/en/) · [OVO Lab](https://roy-tong.github.io/ovo/en.html) · [Research](https://roy-tong.github.io/en/academic/) · [X @elliwoodtong](https://x.com/elliwoodtong) · [Discord](https://discord.gg/UqrM8MCXb)
+## Three results you can check yourself
+
+1. **A $100 AI bill adds up — why is it still a bad renewal?**
+   In [Verovo](https://github.com/roy-tong/verovo) `v2.3.0`'s offline sample contract, the invoice matches the agreed $100, but delivery fails the buyer's terms: at most 2 human takeovers were allowed, 5 happened, and 1 completion record is missing.
+
+   ```bash
+   pipx install verovo==2.3.0 && verovo review --sample
+   ```
+
+   ```text
+   CHARGES: PASS (1 checks; 0 evidence gaps)
+   DELIVERY: FAIL (2 checks; 1 evidence gaps)
+   ```
+
+   [Walkthrough & source](https://github.com/roy-tong/Verovo#a-correct-bill-can-still-be-a-bad-renewal) · [OVO homepage](https://roy-tong.github.io/ovo/en.html)
+
+2. **Two requests with identical token counts cannot simply be deduplicated.**
+   My fix was merged upstream in [codeburn PR #1264](https://github.com/getagentseal/codeburn/pull/1264): when Codex `total_token_usage` is missing, requests are keyed by source path and physical record offset, preserving distinct equal-usage requests while still deduplicating re-reads of the same record (no cross-file replay-deduplication is claimed without cumulative identity). Regression tests: [`tests/codex-missing-cumulative.test.ts`](https://github.com/getagentseal/codeburn/blob/main/tests/codex-missing-cumulative.test.ts).
+
+   I also caught a similar token-merging mistake in my own website checkup and fixed it publicly, with a browser regression suite added: [live checkup](https://roy-tong.github.io/ovo/checkup/) · [public commit history](https://github.com/roy-tong/ovo/commits/main/assets/bill-checkup.js).
+
+   Across this work, my record is: **27 PRs merged into 26 external repositories (as of 2027-01-02): 20 code, pricing, compatibility or test changes, 1 evaluation fixture contribution, and 6 awesome/directory listings** ([GitHub search](https://github.com/search?q=author%3Aroy-tong+is%3Apr+is%3Amerged+-user%3Aroy-tong&type=pullrequests)). See the [itemized audit report](https://github.com/roy-tong/Verovo/blob/main/campaigns/audit-report-2026-09.md) and [blog writeup](https://roy-tong.github.io/en/notes/five-token-accounting-bugs-110-trackers/) for per-tool findings rather than one undifferentiated multiplier.
+
+3. **Can an AI-edited 360° video still be edited by a creator?**
+   [Vidovo](https://github.com/roy-tong/Vidovo) (`v1.25.7`) exports MP4 plus editable NLE drafts through its built-in UEP engine. **Verified:** a live CapCut 9.9.0 round-trip on macOS — 7/7 stages PASS (import, open, save, reopen, export, visual, audio) on a 24-frame minimal project exported to 1080p `.mov` (`SSIM 0.99912`), plus real 360° footage runs (Insta360 X5, DJI Osmo 360, and an 11.1-minute 5.7K recording baked into CapCut native drafts and Premiere FCP7 XML, `DELIVERED`). **Not yet verified (`UNCHECKED`):** live Premiere Pro / DaVinci Resolve desktop host round-trip (`NLE-001`) and the two-creator blind-review Gold Set (`EVAL-001`).
+
+   [Showcase](https://github.com/roy-tong/Vidovo/blob/main/docs/showcase-real-footage.md) · [Interop report](https://github.com/roy-tong/Vidovo/blob/main/docs/interop-real-sample-report.md) · [Open gates](https://github.com/roy-tong/Vidovo/blob/main/docs/vidovo-external-blockers.md)
+
+   ```bash
+   # Headless draft compile & convert locally (live CapCut round-trip requires a local CapCut install)
+   pipx install vidovo==1.25.7
+   uep synthetic ./vidovo-demo --targets resolve,premiere
+   uep project convert ./vidovo-demo --target capcut --output ./capcut-draft --allow-bake --allow-partial
+   ```
+
+## Recent changes & corrections
+
+Updated 2027-01-02.
+
+- **2027-01-02 — Verovo buyer reopen checks:** Merged external contributor `milddrunker`'s [PR #173](https://github.com/roy-tong/Verovo/pull/173) (closes [#166](https://github.com/roy-tong/Verovo/issues/166)) to distinguish complete 72h observation windows from incomplete exports via an optional `recontact_observed_until` timestamp. Merged to `main` after `v2.3.0` shipped — it is **not** in PyPI `2.3.0` yet; the released-package follow-up is tracked separately.
+- **2027-01-02 — Corrected public evidence labels:** Reclassified two benchmark entries from "PR merged" to "maintainer adopted" where maintainers shipped the fix independently, and broke the 27-PR count down into its actual categories (20 code/pricing/compatibility/test, 1 evaluation fixture, 6 directory listings). [Benchmark & labels](https://roy-tong.github.io/ovo/benchmark/en.html).
+- **2026-12-31 — Verovo 2.3.0 released:** [Release `v2.3.0`](https://github.com/roy-tong/Verovo/releases/tag/v2.3.0) on PyPI (the pinned sample above). Also merged contributor `rksharma-owg`'s [PR #171](https://github.com/roy-tong/Verovo/pull/171) on Dec 30, preserving Claude Code runtime labels in share summaries.
 
 ---
 
@@ -40,14 +78,14 @@ GitHub is where all the code, bug audits, and reproducible demos live behind **O
 
 ## 02 · OVO Lab Ventures
 
-**[OVO Lab Ventures](https://roy-tong.github.io/ovo/en.html#products)** builds **AI-Native Professional Services** (*Beyond Assistance. Deliver Outcomes.*), focused into **three core commercial mainlines and one independent creator side-track**:
+**[OVO Lab Ventures](https://roy-tong.github.io/ovo/#products)** builds **AI-Native Professional Services** (*Beyond Assistance. Deliver Outcomes.*), structured into **three core commercial mainlines and one independent creator track**:
 
 | Track | Project | Role & Deliverable | Current status |
 | --- | --- | --- | --- |
-| Core Mainline 1 | **[Verovo](https://github.com/roy-tong/verovo)** | AI bill & Proof Bundle verification ([![GitHub Stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=flat-square)](https://github.com/roy-tong/Verovo/stargazers)): audit charges, verify task delivery (`CPAO`), and select tools & sources with zero pay-to-rank (`route-bench` / `content-audit`) | Open-source flagship (`v2.2.0`) |
-| Core Mainline 2 | **[Adovo](https://github.com/roy-tong/Adovo)** | Full-channel commercial growth engine: 11-channel paid acquisition (`PACE`), organic social & B2B outreach (merged from Growovo), creative/lander compliance, and 3-tier net-profit attribution | Engineering preview (`v2.2.0`) |
-| Core Mainline 3 | **[Resovo](https://github.com/roy-tong/Resovo)** | Empirical & scientific research workbench: 24-source primary market/user research & seven-node pain graph (merged from Askovo), 7-primitive deterministic research continuity kernel, signal briefs & HTML decks | Engineering preview (`v1.4.0`) |
+| Core Mainline | **[Verovo](https://github.com/roy-tong/verovo)** | *Know what your agents cost. Know what they deliver.* AI bill & Proof Bundle verification ([![GitHub Stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=flat-square)](https://github.com/roy-tong/Verovo/stargazers)): audit charges, verify task delivery (`CPAO`), and select tools & sources with zero pay-to-rank (`route-bench` / `content-audit`) | Open-source flagship (`v2.3.0`) |
 | Creator Track | **[Vidovo](https://github.com/roy-tong/Vidovo)** | Independent open-source spatial cinematography & panoramic editing runtime (`Understand → Plan → Render` with built-in UEP engine for CapCut, Premiere Pro, DaVinci Resolve + MP4) | Open-source preview (`v1.25.7`) |
+| Core Mainline | **[Resovo](https://github.com/roy-tong/Resovo)** | Empirical & scientific research workbench: 24-source primary market/user research & seven-node pain graph (merged from Askovo), 7-primitive deterministic research continuity kernel, signal briefs & HTML decks | Engineering preview (`v1.4.0`) |
+| Core Mainline | **[Adovo](https://github.com/roy-tong/Adovo)** | Full-channel commercial growth engine: 11-channel paid acquisition (`PACE`), organic social & B2B outreach (merged from Growovo), creative/lander compliance, and 3-tier net-profit attribution | Engineering preview (`v2.2.0`) |
 
 > **2026-12-27 Portfolio Consolidation:** **[Askovo](https://github.com/roy-tong/askovo)** (primary demand validation) is now integrated into **Resovo**; **[Growovo](https://github.com/roy-tong/Growovo)** (organic social, community & B2B outreach) is now integrated into **Adovo**; **[Folovo](https://github.com/roy-tong/Folovo)** splits marketing creative/lander checks into **Adovo** and research essays/HTML decks into **Resovo**. Standalone CLI packages (`askovo`, `growovo`, `folovo`) remain available as compatibility aliases.
 
@@ -62,7 +100,7 @@ All OVO Lab systems share open contracts, local-first runtimes, and deterministi
 
 ```bash
 # Verovo — audit AI spend, Proof Bundles & zero-kickback tool selection
-pipx install verovo && verovo review --sample
+pipx install verovo==2.3.0 && verovo review --sample
 
 # Adovo — full-channel growth pilot (11 paid channels + organic outreach)
 pip install "git+https://github.com/roy-tong/Adovo.git@v2.2.0" && adovo pilot demo
@@ -103,6 +141,6 @@ Other public engineering & research repositories:
 ## Canonical Facts & Contact
 
 - **Roy Tong** (`@roy-tong`) — Entrepreneur & Independent Researcher; Founder of **OVO Lab**.
-- **Personal Website:** [roy-tong.github.io](https://roy-tong.github.io/en/) · **About:** [/en/about/](https://roy-tong.github.io/en/about/) · **Contact:** [/en/support/](https://roy-tong.github.io/en/support/)
-- **OVO Lab:** [roy-tong.github.io/ovo/](https://roy-tong.github.io/ovo/en.html) · **OVO Lab Research:** [roy-tong.github.io/en/academic/](https://roy-tong.github.io/en/academic/) · **Agent Manifest:** [agent-tools.json](https://roy-tong.github.io/ovo/agent-tools.json)
+- **Personal Website:** [roy-tong.github.io](https://roy-tong.github.io/) · [English](https://roy-tong.github.io/en/) · **About:** [/en/about/](https://roy-tong.github.io/en/about/) · **Contact:** [/en/support/](https://roy-tong.github.io/en/support/)
+- **OVO Lab:** [roy-tong.github.io/ovo/](https://roy-tong.github.io/ovo/) · **OVO Lab Research:** [roy-tong.github.io/en/academic/](https://roy-tong.github.io/en/academic/) · **Agent Manifest:** [agent-tools.json](https://roy-tong.github.io/ovo/agent-tools.json)
 - **Community:** [X @elliwoodtong](https://x.com/elliwoodtong) · [OVO Lab Discord](https://discord.gg/UqrM8MCXb) · [简体中文](README.zh-CN.md)
