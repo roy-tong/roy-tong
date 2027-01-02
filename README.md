@@ -59,7 +59,7 @@ Updated 2027-01-02.
 
 - **2027-01-02 — Verovo `v2.3.1` released:** Merged external contributor `milddrunker`'s [PR #173](https://github.com/roy-tong/Verovo/pull/173) (closes [#166](https://github.com/roy-tong/Verovo/issues/166)) to distinguish complete 72h observation windows from incomplete exports via an optional `recontact_observed_until` timestamp. Released in PyPI [`v2.3.1`](https://github.com/roy-tong/Verovo/releases/tag/v2.3.1) on 2027-01-02 together with the post-window coverage regression guard.
 - **2027-01-02 — Corrected public evidence labels:** Reclassified two benchmark entries from "PR merged" to "maintainer adopted" where maintainers shipped the fix independently, and broke the 27-PR count down into its actual categories (20 code/pricing/compatibility/test, 1 evaluation fixture, 6 directory listings). [Benchmark & labels](https://roy-tong.github.io/ovo/benchmark/en.html).
-- **2026-12-31 — Verovo 2.3.0 released:** [Release `v2.3.1`](https://github.com/roy-tong/Verovo/releases/tag/v2.3.1) on PyPI (the pinned sample above). Also merged contributor `rksharma-owg`'s [PR #171](https://github.com/roy-tong/Verovo/pull/171) on Dec 30, preserving Claude Code runtime labels in share summaries.
+- **2026-12-31 — Verovo 2.3.0 baseline:** [Release `v2.3.0`](https://github.com/roy-tong/Verovo/releases/tag/v2.3.0) on PyPI. Also merged contributor `rksharma-owg`'s [PR #171](https://github.com/roy-tong/Verovo/pull/171) on Dec 30, preserving Claude Code runtime labels in share summaries. Also merged contributor `rksharma-owg`'s [PR #171](https://github.com/roy-tong/Verovo/pull/171) on Dec 30, preserving Claude Code runtime labels in share summaries.
 
 ---
 

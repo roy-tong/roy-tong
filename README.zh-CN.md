@@ -59,7 +59,7 @@
 
 - **2027-01-02 — Verovo `v2.3.1` 发布：** 合入外部贡献者 `milddrunker` 的 [PR #173](https://github.com/roy-tong/Verovo/pull/173)（关闭 [#166](https://github.com/roy-tong/Verovo/issues/166)），通过可选字段 `recontact_observed_until` 区分「完整的 72 小时观察窗口」与「未导全的日志」。已于 2027-01-02 随 PyPI [`v2.3.1`](https://github.com/roy-tong/Verovo/releases/tag/v2.3.1) 发布，并同步补上窗口外时间戳仍需完整覆盖证明的回归修复。
 - **2027-01-02 — 更正公开证据标签：** 将基准表中两个由维护者自行发布修复的条目从「PR merged（PR 已合入）」改标为「maintainer adopted（维护者采纳）」，并把 27 个合入 PR 拆回真实构成（20 个代码/价格/兼容性/测试修改、1 个评测夹具、6 个目录收录）。[基准与标签页](https://roy-tong.github.io/ovo/benchmark/en.html)。
-- **2026-12-31 — Verovo 2.3.0 发布：** [Release `v2.3.1`](https://github.com/roy-tong/Verovo/releases/tag/v2.3.1) 已上 PyPI（即上方固定版本命令）。另于 12 月 30 日合入贡献者 `rksharma-owg` 的 [PR #171](https://github.com/roy-tong/Verovo/pull/171)，修复分享摘要中 Claude Code 运行时标签的保留问题。
+- **2026-12-31 — Verovo 2.3.0 基线：** [Release `v2.3.0`](https://github.com/roy-tong/Verovo/releases/tag/v2.3.0) 在 PyPI 发布。另于 12 月 30 日合入贡献者 `rksharma-owg` 的 [PR #171](https://github.com/roy-tong/Verovo/pull/171)，修复分享摘要中 Claude Code 运行时标签的保留问题。
 
 ---
 
